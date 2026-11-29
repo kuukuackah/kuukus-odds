@@ -1,9 +1,60 @@
 {
-  "generatedAt": "2026-11-28T07:38:02.250Z",
-  "gameDate": "20261128",
+  "generatedAt": "2026-11-29T07:13:02.914Z",
+  "gameDate": "20261129",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
   "quotaUsed": 23,
   "quotaRemaining": 977,
   "moneyline": [],
-  "moneyline_excluded": []
+  "moneyline_excluded": [
+    {
+      "fixture": "Atlanta Falcons v Minnesota Vikings",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Baltimore Ravens v Houston Texans",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Las Vegas Raiders v Cleveland Browns",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "New England Patriots v Los Angeles Chargers",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "New Orleans Saints v Cincinnati Bengals",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "New York Giants v Indianapolis Colts",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "New York Jets v Miami Dolphins",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Seattle Seahawks v San Francisco 49ers",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Tennessee Titans v Jacksonville Jaguars",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Washington Commanders v Arizona Cardinals",
+      "gameDate": "2026-11-29",
+      "reason": "no usable moneyline price"
+    }
+  ]
 }
