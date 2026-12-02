@@ -1,59 +1,42 @@
 {
-  "generatedAt": "2026-12-01T15:56:29.069Z",
+  "generatedAt": "2026-12-02T21:35:22.737Z",
   "apiCallsUsed": 29,
-  "apiQuotaUsed": 28,
-  "apiQuotaRemaining": 472,
+  "apiQuotaUsed": 57,
+  "apiQuotaRemaining": 443,
   "fh05ApiCallsUsed": 20,
-  "fh05ApiQuotaUsed": 20,
-  "fh05ApiQuotaRemaining": 480,
+  "fh05ApiQuotaUsed": 36,
+  "fh05ApiQuotaRemaining": 464,
   "over1_5": [
     {
       "fixture": "Bayern Munich v SC Paderborn",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-04T19:30:00Z",
-      "fairProbability": 0.891,
-      "bookCount": 8,
+      "fairProbability": 0.906,
+      "bookCount": 7,
       "books": [
         "LeoVegas",
         "Ladbrokes",
         "Coral",
         "Paddy Power",
         "Sky Bet",
-        "William Hill",
-        "LiveScore Bet",
-        "Virgin Bet"
+        "Betfair",
+        "William Hill"
       ]
     },
     {
       "fixture": "Barcelona v Atlético Madrid",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-02T20:30:00Z",
-      "fairProbability": 0.883,
-      "bookCount": 6,
+      "commenceTime": "2026-12-02T20:32:00Z",
+      "fairProbability": 0.855,
+      "bookCount": 7,
       "books": [
+        "Virgin Bet",
         "LeoVegas",
-        "William Hill",
+        "LiveScore Bet",
+        "Betway",
         "Paddy Power",
-        "Sky Bet",
         "Coral",
         "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "Real Sociedad v Real Madrid",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-02T18:00:00Z",
-      "fairProbability": 0.879,
-      "bookCount": 8,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "William Hill",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Ladbrokes",
-        "Coral"
       ]
     },
     {
@@ -61,7 +44,7 @@
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-05T14:30:00Z",
       "fairProbability": 0.844,
-      "bookCount": 9,
+      "bookCount": 10,
       "books": [
         "LeoVegas",
         "Betway",
@@ -71,14 +54,15 @@
         "Paddy Power",
         "Sky Bet",
         "Virgin Bet",
-        "LiveScore Bet"
+        "LiveScore Bet",
+        "Betfair"
       ]
     },
     {
       "fixture": "Toulouse v Paris Saint Germain",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-04T19:45:00Z",
-      "fairProbability": 0.837,
+      "fairProbability": 0.838,
       "bookCount": 9,
       "books": [
         "Betway",
@@ -86,37 +70,18 @@
         "William Hill",
         "Paddy Power",
         "Sky Bet",
+        "Betfair",
         "LiveScore Bet",
-        "Virgin Bet",
         "Ladbrokes",
         "Coral"
-      ]
-    },
-    {
-      "fixture": "Chelsea v Crystal Palace",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
-      "fairProbability": 0.83,
-      "bookCount": 10,
-      "books": [
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes",
-        "William Hill",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Betway",
-        "LiveScore Bet",
-        "Virgin Bet"
       ]
     },
     {
       "fixture": "Monza v Como",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-05T14:00:00Z",
-      "fairProbability": 0.822,
-      "bookCount": 9,
+      "fairProbability": 0.828,
+      "bookCount": 10,
       "books": [
         "Betway",
         "LeoVegas",
@@ -125,6 +90,7 @@
         "Sky Bet",
         "LiveScore Bet",
         "Virgin Bet",
+        "Betfair",
         "Ladbrokes",
         "Coral"
       ]
@@ -133,50 +99,23 @@
       "fixture": "FC Energie Cottbus v VfL Osnabrück",
       "sport": "soccer_germany_bundesliga2",
       "commenceTime": "2026-12-04T17:30:00Z",
-      "fairProbability": 0.81,
-      "bookCount": 4,
+      "fairProbability": 0.795,
+      "bookCount": 6,
       "books": [
         "LiveScore Bet",
         "Virgin Bet",
         "LeoVegas",
-        "William Hill"
-      ]
-    },
-    {
-      "fixture": "St. Louis City SC v Los Angeles FC",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-03T01:30:00Z",
-      "fairProbability": 0.797,
-      "bookCount": 5,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Coral",
         "William Hill",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "New England Revolution v Philadelphia Union",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-03T00:00:00Z",
-      "fairProbability": 0.791,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
         "Ladbrokes",
-        "Coral",
-        "William Hill",
-        "Virgin Bet",
-        "LiveScore Bet"
+        "Coral"
       ]
     },
     {
       "fixture": "Bologna v AS Roma",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-04T19:45:00Z",
-      "fairProbability": 0.786,
-      "bookCount": 9,
+      "fairProbability": 0.789,
+      "bookCount": 10,
       "books": [
         "Betway",
         "LeoVegas",
@@ -185,6 +124,7 @@
         "Sky Bet",
         "LiveScore Bet",
         "Virgin Bet",
+        "Betfair",
         "Ladbrokes",
         "Coral"
       ]
@@ -193,7 +133,7 @@
       "fixture": "Bolton Wanderers v Blackburn Rovers",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.784,
+      "fairProbability": 0.782,
       "bookCount": 6,
       "books": [
         "Virgin Bet",
@@ -202,23 +142,6 @@
         "Coral",
         "Ladbrokes",
         "William Hill"
-      ]
-    },
-    {
-      "fixture": "Coventry City v Ipswich Town",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-01T20:00:00Z",
-      "fairProbability": 0.783,
-      "bookCount": 8,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "William Hill",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Ladbrokes",
-        "Coral"
       ]
     },
     {
@@ -237,10 +160,38 @@
       ]
     },
     {
+      "fixture": "New England Revolution v Philadelphia Union",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-03T00:00:00Z",
+      "fairProbability": 0.769,
+      "bookCount": 4,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Coral",
+        "William Hill"
+      ]
+    },
+    {
+      "fixture": "Sheffield United v West Ham United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-04T20:00:00Z",
+      "fairProbability": 0.752,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Coral",
+        "Ladbrokes",
+        "William Hill"
+      ]
+    },
+    {
       "fixture": "Lille v Auxerre",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-05T16:15:00Z",
-      "fairProbability": 0.751,
+      "fairProbability": 0.75,
       "bookCount": 9,
       "books": [
         "Betway",
@@ -248,23 +199,38 @@
         "William Hill",
         "Paddy Power",
         "Sky Bet",
-        "LiveScore Bet",
+        "Betfair",
         "Virgin Bet",
         "Ladbrokes",
         "Coral"
       ]
     },
     {
-      "fixture": "Sheffield United v West Ham United",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-04T20:00:00Z",
-      "fairProbability": 0.743,
-      "bookCount": 4,
+      "fixture": "Annecy FC v Stade Lavallois",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-04T19:00:00Z",
+      "fairProbability": 0.747,
+      "bookCount": 5,
+      "books": [
+        "William Hill",
+        "Coral",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Ladbrokes"
+      ]
+    },
+    {
+      "fixture": "St. Louis City SC v Los Angeles FC",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-03T01:30:00Z",
+      "fairProbability": 0.747,
+      "bookCount": 5,
       "books": [
         "LeoVegas",
-        "Coral",
         "Ladbrokes",
-        "William Hill"
+        "Coral",
+        "William Hill",
+        "LiveScore Bet"
       ]
     },
     {
@@ -283,21 +249,22 @@
       ]
     },
     {
-      "fixture": "Hull City v Nottingham Forest",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
-      "fairProbability": 0.732,
-      "bookCount": 9,
+      "fixture": "Alavés v Espanyol",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-04T20:00:00Z",
+      "fairProbability": 0.701,
+      "bookCount": 10,
       "books": [
         "LeoVegas",
-        "Coral",
-        "Ladbrokes",
-        "Paddy Power",
-        "William Hill",
-        "Sky Bet",
-        "Betfair",
         "Betway",
-        "Virgin Bet"
+        "William Hill",
+        "Paddy Power",
+        "Sky Bet",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Betfair",
+        "Coral",
+        "Ladbrokes"
       ]
     },
     {
@@ -313,15 +280,34 @@
         "Virgin Bet",
         "Ladbrokes"
       ]
+    },
+    {
+      "fixture": "Chelsea v Crystal Palace",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
+      "fairProbability": 0.144,
+      "bookCount": 3,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "LiveScore Bet"
+      ]
     }
   ],
   "over1_5_excluded": [
     {
-      "fixture": "Annecy FC v Stade Lavallois",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-04T19:00:00Z",
+      "fixture": "Hull City v Nottingham Forest",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
       "excluded": true,
-      "reason": "lookup failed: 429 Too Many Requests — /v4/sports/soccer_france_ligue_two/events/950dd1c38709b8c75bc4071a376daf2e/odds?apiKey=679f700125c71e46113e385becadceeb&oddsFormat=decimal&dateFormat=iso&regions=uk&markets=alternate_totals — {\"message\":\"Requests are too frequent\",\"error_code\":\"EXCEEDED_FREQ_LIMIT\",\"details_url\":\"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit\"}\n"
+      "reason": "no 1.5 line available"
+    },
+    {
+      "fixture": "Manchester City v Leeds United",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
+      "excluded": true,
+      "reason": "no 1.5 line available"
     },
     {
       "fixture": "Bayer Leverkusen v Borussia Monchengladbach",
@@ -338,9 +324,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Alavés v Espanyol",
+      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-04T20:00:00Z",
+      "commenceTime": "2026-12-05T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -373,7 +359,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Manchester City v Leeds United",
+      "fixture": "Liverpool v Sunderland",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T19:30:00Z",
       "excluded": true,
@@ -401,9 +387,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
+      "fixture": "Rayo Vallecano v Levante",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T13:00:00Z",
+      "commenceTime": "2026-12-05T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -436,9 +422,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Liverpool v Sunderland",
+      "fixture": "Brentford v Arsenal",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
+      "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -464,9 +450,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rayo Vallecano v Levante",
+      "fixture": "Villarreal v Real Sociedad",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T15:15:00Z",
+      "commenceTime": "2026-12-05T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -492,7 +478,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brentford v Arsenal",
+      "fixture": "Aston Villa v Everton",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -520,9 +506,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Real Sociedad",
+      "fixture": "Barcelona v Celta Vigo",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T17:30:00Z",
+      "commenceTime": "2026-12-05T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -548,7 +534,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Aston Villa v Everton",
+      "fixture": "Bournemouth v Brighton and Hove Albion",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -576,9 +562,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Barcelona v Celta Vigo",
+      "fixture": "CA Osasuna v Elche CF",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T20:00:00Z",
+      "commenceTime": "2026-12-06T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -604,7 +590,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Bournemouth v Brighton and Hove Albion",
+      "fixture": "Newcastle United v Manchester United",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -632,9 +618,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "CA Osasuna v Elche CF",
+      "fixture": "Athletic Bilbao v Real Madrid",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T13:00:00Z",
+      "commenceTime": "2026-12-06T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -660,9 +646,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Manchester United",
+      "fixture": "Tottenham Hotspur v Fulham",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T20:15:00Z",
+      "commenceTime": "2026-12-03T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -688,9 +674,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Athletic Bilbao v Real Madrid",
+      "fixture": "Getafe v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T15:15:00Z",
+      "commenceTime": "2026-12-06T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -716,9 +702,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Tottenham Hotspur v Fulham",
+      "fixture": "Chelsea v Liverpool",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-03T20:00:00Z",
+      "commenceTime": "2026-12-05T12:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -737,9 +723,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Getafe v Valencia",
+      "fixture": "Atlético Madrid v Real Betis",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T17:30:00Z",
+      "commenceTime": "2026-12-06T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -758,9 +744,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Chelsea v Liverpool",
+      "fixture": "Aston Villa v Crystal Palace",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T12:30:00Z",
+      "commenceTime": "2026-12-05T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -779,9 +765,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Real Betis",
+      "fixture": "Sevilla v Málaga",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T20:00:00Z",
+      "commenceTime": "2026-12-07T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -800,7 +786,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Aston Villa v Crystal Palace",
+      "fixture": "Bournemouth v Hull City",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
       "excluded": true,
@@ -821,9 +807,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Sevilla v Málaga",
+      "fixture": "Elche CF v Sevilla",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-07T20:00:00Z",
+      "commenceTime": "2026-12-11T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -842,9 +828,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Bournemouth v Hull City",
+      "fixture": "Manchester United v Coventry City",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Blackburn Rovers v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -856,9 +849,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Elche CF v Sevilla",
+      "fixture": "Levante v Alavés",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-11T20:00:00Z",
+      "commenceTime": "2026-12-12T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -877,9 +870,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Manchester United v Coventry City",
+      "fixture": "Leeds United v Ipswich Town",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Swansea City v Bolton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -891,9 +891,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Levante v Alavés",
+      "fixture": "Villarreal v Rayo Vallecano",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T13:00:00Z",
+      "commenceTime": "2026-12-12T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -912,9 +912,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Leeds United v Ipswich Town",
+      "fixture": "Nottingham Forest v Brighton and Hove Albion",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-05T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Bromwich Albion v Cardiff City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -926,9 +933,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Rayo Vallecano",
+      "fixture": "Málaga v Barcelona",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T15:15:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -947,9 +954,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Nottingham Forest v Brighton and Hove Albion",
+      "fixture": "Brentford v Manchester City",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T17:30:00Z",
+      "commenceTime": "2026-12-05T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Wrexham AFC v Charlton Athletic",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -961,9 +975,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Málaga v Barcelona",
+      "fixture": "Real Betis v Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T17:30:00Z",
+      "commenceTime": "2026-12-12T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -982,9 +996,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brentford v Manchester City",
+      "fixture": "Everton v Fulham",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T20:00:00Z",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Millwall v Sheffield United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -996,9 +1017,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Betis v Real Racing Club de Santander",
+      "fixture": "Atlético Madrid v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T20:00:00Z",
+      "commenceTime": "2026-12-13T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1017,9 +1038,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Everton v Fulham",
+      "fixture": "Newcastle United v Sunderland",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-06T14:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1031,9 +1059,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Valencia",
+      "fixture": "Deportivo La Coruña v Athletic Bilbao",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T13:00:00Z",
+      "commenceTime": "2026-12-13T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1052,30 +1080,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Sunderland",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Deportivo La Coruña v Athletic Bilbao",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T15:15:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Atalanta BC v Genoa",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Tottenham Hotspur v Arsenal",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-06T16:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Birmingham City v Watford",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1087,9 +1101,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Juventus v Monza",
+      "fixture": "Atalanta BC v Genoa",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T19:45:00Z",
+      "commenceTime": "2026-12-14T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Ham United v Middlesbrough",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1101,87 +1122,82 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
+      "fixture": "Juventus v Monza",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Derby County v Bristol City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
       "fixture": "Espanyol v Celta Vigo",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-14T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lincoln City v Stoke City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Preston North End v Portsmouth",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Southampton v Burnley",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     }
   ],
   "firstHalfOver0_5": [
     {
-      "fixture": "Barcelona v Atlético Madrid",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-02T20:30:00Z",
-      "fairProbability": 0.808,
-      "bookCount": 5,
-      "books": [
-        "Virgin Bet",
-        "LeoVegas",
-        "LiveScore Bet",
-        "Betway",
-        "Paddy Power"
-      ]
-    },
-    {
       "fixture": "Bayern Munich v SC Paderborn",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-04T19:30:00Z",
-      "fairProbability": 0.804,
-      "bookCount": 4,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "Real Sociedad v Real Madrid",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-02T18:00:00Z",
-      "fairProbability": 0.804,
+      "fairProbability": 0.824,
       "bookCount": 6,
       "books": [
-        "Virgin Bet",
-        "LeoVegas",
-        "LiveScore Bet",
         "Betway",
+        "LeoVegas",
         "Paddy Power",
-        "Betfair"
+        "Betfair",
+        "LiveScore Bet",
+        "Virgin Bet"
       ]
     },
     {
       "fixture": "Toulouse v Paris Saint Germain",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-04T19:45:00Z",
-      "fairProbability": 0.765,
-      "bookCount": 2,
+      "fairProbability": 0.769,
+      "bookCount": 4,
       "books": [
         "Betway",
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "Chelsea v Crystal Palace",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
-      "fairProbability": 0.764,
-      "bookCount": 6,
-      "books": [
         "LeoVegas",
         "Paddy Power",
-        "Betfair",
-        "Betway",
-        "LiveScore Bet",
-        "Virgin Bet"
+        "Betfair"
       ]
     },
     {
       "fixture": "Augsburg v 1. FC Köln",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-05T14:30:00Z",
-      "fairProbability": 0.764,
+      "fairProbability": 0.766,
       "bookCount": 4,
       "books": [
         "LeoVegas",
@@ -1194,73 +1210,38 @@
       "fixture": "Monza v Como",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-05T14:00:00Z",
-      "fairProbability": 0.748,
+      "fairProbability": 0.752,
       "bookCount": 4,
       "books": [
         "Betway",
         "LeoVegas",
         "LiveScore Bet",
         "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "New England Revolution v Philadelphia Union",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-03T00:00:00Z",
-      "fairProbability": 0.73,
-      "bookCount": 3,
-      "books": [
-        "LeoVegas",
-        "Virgin Bet",
-        "LiveScore Bet"
       ]
     },
     {
       "fixture": "FC Energie Cottbus v VfL Osnabrück",
       "sport": "soccer_germany_bundesliga2",
       "commenceTime": "2026-12-04T17:30:00Z",
-      "fairProbability": 0.724,
+      "fairProbability": 0.725,
       "bookCount": 1,
       "books": [
         "LeoVegas"
       ]
     },
     {
-      "fixture": "St. Louis City SC v Los Angeles FC",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-03T01:30:00Z",
-      "fairProbability": 0.724,
-      "bookCount": 3,
-      "books": [
-        "LeoVegas",
-        "Virgin Bet",
-        "LiveScore Bet"
-      ]
-    },
-    {
-      "fixture": "Coventry City v Ipswich Town",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-01T20:00:00Z",
-      "fairProbability": 0.717,
-      "bookCount": 4,
+      "fixture": "Bologna v AS Roma",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-04T19:45:00Z",
+      "fairProbability": 0.722,
+      "bookCount": 6,
       "books": [
         "Betway",
         "LeoVegas",
         "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Bologna v AS Roma",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-04T19:45:00Z",
-      "fairProbability": 0.713,
-      "bookCount": 4,
-      "books": [
-        "Betway",
-        "LeoVegas",
         "LiveScore Bet",
-        "Virgin Bet"
+        "Virgin Bet",
+        "Betfair"
       ]
     },
     {
@@ -1274,10 +1255,34 @@
       ]
     },
     {
+      "fixture": "New England Revolution v Philadelphia Union",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-03T00:00:00Z",
+      "fairProbability": 0.701,
+      "bookCount": 3,
+      "books": [
+        "LeoVegas",
+        "Virgin Bet",
+        "LiveScore Bet"
+      ]
+    },
+    {
+      "fixture": "Sheffield United v West Ham United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-04T20:00:00Z",
+      "fairProbability": 0.698,
+      "bookCount": 3,
+      "books": [
+        "LeoVegas",
+        "Virgin Bet",
+        "LiveScore Bet"
+      ]
+    },
+    {
       "fixture": "Bolton Wanderers v Blackburn Rovers",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.701,
+      "fairProbability": 0.698,
       "bookCount": 3,
       "books": [
         "Virgin Bet",
@@ -1286,10 +1291,10 @@
       ]
     },
     {
-      "fixture": "Sheffield United v West Ham United",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-04T20:00:00Z",
-      "fairProbability": 0.698,
+      "fixture": "St. Louis City SC v Los Angeles FC",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-03T01:30:00Z",
+      "fairProbability": 0.696,
       "bookCount": 3,
       "books": [
         "LeoVegas",
@@ -1311,33 +1316,6 @@
       ]
     },
     {
-      "fixture": "Hull City v Nottingham Forest",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
-      "fairProbability": 0.688,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "Paddy Power",
-        "Betfair",
-        "Betway",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "Bristol City v Swansea City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.681,
-      "bookCount": 3,
-      "books": [
-        "Virgin Bet",
-        "LiveScore Bet",
-        "LeoVegas"
-      ]
-    },
-    {
       "fixture": "Annecy FC v Stade Lavallois",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-04T19:00:00Z",
@@ -1346,6 +1324,33 @@
       "books": [
         "LiveScore Bet",
         "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Bristol City v Swansea City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-05T12:30:00Z",
+      "fairProbability": 0.673,
+      "bookCount": 3,
+      "books": [
+        "Virgin Bet",
+        "LiveScore Bet",
+        "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "Alavés v Espanyol",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-04T20:00:00Z",
+      "fairProbability": 0.664,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Betfair"
       ]
     },
     {
@@ -1362,6 +1367,34 @@
   ],
   "firstHalfOver0_5_excluded": [
     {
+      "fixture": "Chelsea v Crystal Palace",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
+      "excluded": true,
+      "reason": "no first-half 0.5 line available"
+    },
+    {
+      "fixture": "Barcelona v Atlético Madrid",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-02T20:32:00Z",
+      "excluded": true,
+      "reason": "no first-half 0.5 line available"
+    },
+    {
+      "fixture": "Hull City v Nottingham Forest",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
+      "excluded": true,
+      "reason": "no first-half 0.5 line available"
+    },
+    {
+      "fixture": "Manchester City v Leeds United",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-02T19:30:00Z",
+      "excluded": true,
+      "reason": "no first-half 0.5 line available"
+    },
+    {
       "fixture": "Bayer Leverkusen v Borussia Monchengladbach",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-05T14:30:00Z",
@@ -1376,9 +1409,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Alavés v Espanyol",
+      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-04T20:00:00Z",
+      "commenceTime": "2026-12-05T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1411,7 +1444,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Manchester City v Leeds United",
+      "fixture": "Liverpool v Sunderland",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T19:30:00Z",
       "excluded": true,
@@ -1439,9 +1472,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
+      "fixture": "Rayo Vallecano v Levante",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T13:00:00Z",
+      "commenceTime": "2026-12-05T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1474,9 +1507,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Liverpool v Sunderland",
+      "fixture": "Brentford v Arsenal",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T19:30:00Z",
+      "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1502,9 +1535,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rayo Vallecano v Levante",
+      "fixture": "Villarreal v Real Sociedad",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T15:15:00Z",
+      "commenceTime": "2026-12-05T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1530,7 +1563,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brentford v Arsenal",
+      "fixture": "Aston Villa v Everton",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -1558,9 +1591,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Real Sociedad",
+      "fixture": "Barcelona v Celta Vigo",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T17:30:00Z",
+      "commenceTime": "2026-12-05T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1586,7 +1619,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Aston Villa v Everton",
+      "fixture": "Bournemouth v Brighton and Hove Albion",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -1614,9 +1647,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Barcelona v Celta Vigo",
+      "fixture": "CA Osasuna v Elche CF",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T20:00:00Z",
+      "commenceTime": "2026-12-06T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1642,7 +1675,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Bournemouth v Brighton and Hove Albion",
+      "fixture": "Newcastle United v Manchester United",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-02T20:15:00Z",
       "excluded": true,
@@ -1670,9 +1703,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "CA Osasuna v Elche CF",
+      "fixture": "Athletic Bilbao v Real Madrid",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T13:00:00Z",
+      "commenceTime": "2026-12-06T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1698,9 +1731,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Manchester United",
+      "fixture": "Tottenham Hotspur v Fulham",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-02T20:15:00Z",
+      "commenceTime": "2026-12-03T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1726,9 +1759,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Athletic Bilbao v Real Madrid",
+      "fixture": "Getafe v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T15:15:00Z",
+      "commenceTime": "2026-12-06T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1754,9 +1787,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Tottenham Hotspur v Fulham",
+      "fixture": "Chelsea v Liverpool",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-03T20:00:00Z",
+      "commenceTime": "2026-12-05T12:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1775,9 +1808,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Getafe v Valencia",
+      "fixture": "Atlético Madrid v Real Betis",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T17:30:00Z",
+      "commenceTime": "2026-12-06T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1796,9 +1829,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Chelsea v Liverpool",
+      "fixture": "Aston Villa v Crystal Palace",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T12:30:00Z",
+      "commenceTime": "2026-12-05T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1817,9 +1850,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Real Betis",
+      "fixture": "Sevilla v Málaga",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T20:00:00Z",
+      "commenceTime": "2026-12-07T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1838,7 +1871,7 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Aston Villa v Crystal Palace",
+      "fixture": "Bournemouth v Hull City",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
       "excluded": true,
@@ -1859,9 +1892,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Sevilla v Málaga",
+      "fixture": "Elche CF v Sevilla",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-07T20:00:00Z",
+      "commenceTime": "2026-12-11T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1880,9 +1913,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Bournemouth v Hull City",
+      "fixture": "Manchester United v Coventry City",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Blackburn Rovers v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1894,9 +1934,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Elche CF v Sevilla",
+      "fixture": "Levante v Alavés",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-11T20:00:00Z",
+      "commenceTime": "2026-12-12T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1915,9 +1955,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Manchester United v Coventry City",
+      "fixture": "Leeds United v Ipswich Town",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-05T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Swansea City v Bolton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1929,9 +1976,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Levante v Alavés",
+      "fixture": "Villarreal v Rayo Vallecano",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T13:00:00Z",
+      "commenceTime": "2026-12-12T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1950,9 +1997,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Leeds United v Ipswich Town",
+      "fixture": "Nottingham Forest v Brighton and Hove Albion",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-05T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Bromwich Albion v Cardiff City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1964,9 +2018,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Rayo Vallecano",
+      "fixture": "Málaga v Barcelona",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T15:15:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1985,9 +2039,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Nottingham Forest v Brighton and Hove Albion",
+      "fixture": "Brentford v Manchester City",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T17:30:00Z",
+      "commenceTime": "2026-12-05T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Wrexham AFC v Charlton Athletic",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1999,9 +2060,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Málaga v Barcelona",
+      "fixture": "Real Betis v Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T17:30:00Z",
+      "commenceTime": "2026-12-12T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2020,9 +2081,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brentford v Manchester City",
+      "fixture": "Everton v Fulham",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T20:00:00Z",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Millwall v Sheffield United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2034,9 +2102,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Betis v Real Racing Club de Santander",
+      "fixture": "Atlético Madrid v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T20:00:00Z",
+      "commenceTime": "2026-12-13T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2055,9 +2123,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Everton v Fulham",
+      "fixture": "Newcastle United v Sunderland",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-06T14:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2069,9 +2144,9 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Valencia",
+      "fixture": "Deportivo La Coruña v Athletic Bilbao",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T13:00:00Z",
+      "commenceTime": "2026-12-13T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2090,30 +2165,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Sunderland",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Deportivo La Coruña v Athletic Bilbao",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T15:15:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Atalanta BC v Genoa",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Tottenham Hotspur v Arsenal",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-06T16:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Birmingham City v Watford",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2125,9 +2186,16 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Juventus v Monza",
+      "fixture": "Atalanta BC v Genoa",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T19:45:00Z",
+      "commenceTime": "2026-12-14T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Ham United v Middlesbrough",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2139,9 +2207,44 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
+      "fixture": "Juventus v Monza",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Derby County v Bristol City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
       "fixture": "Espanyol v Celta Vigo",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-14T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lincoln City v Stoke City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Preston North End v Portsmouth",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Southampton v Burnley",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-09T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     }

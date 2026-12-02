@@ -1,551 +1,299 @@
 {
-  "generatedAt": "2026-12-01T15:56:32.053Z",
+  "generatedAt": "2026-12-02T21:35:43.975Z",
   "source": "Football Prediction API (boggio-analytics, via RapidAPI) — single-source model odds, not a multi-bookmaker median",
-  "quotaUsed": 27,
-  "quotaRemaining": 73,
+  "quotaUsed": 28,
+  "quotaRemaining": 72,
   "winOrDraw": [
     {
-      "fixture": "SC Faetano v SS Folgore Falciano",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "SS Folgore Falciano",
-      "fairProbability": 0.953,
+      "fixture": "Flamengo RJ v Chapecoense SC",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Flamengo RJ",
+      "fairProbability": 0.957,
       "quotedDoubleChanceOdds": 1.01
     },
     {
-      "fixture": "Inter v Genoa",
-      "competition": "Italy — Coppa Italy",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Inter",
-      "fairProbability": 0.923,
-      "quotedDoubleChanceOdds": 1.028
-    },
-    {
-      "fixture": "Numancia v Athletic Bilbao",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Athletic Bilbao",
-      "fairProbability": 0.902,
-      "quotedDoubleChanceOdds": 1.05
-    },
-    {
-      "fixture": "Dunav Ruse v CSKA Sofia",
-      "competition": "Bulgaria — First PFL",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T16:30:00",
-      "favoriteTeam": "CSKA Sofia",
-      "fairProbability": 0.901,
-      "quotedDoubleChanceOdds": 1.034
-    },
-    {
-      "fixture": "SS Murata v FC Fiorentino",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "FC Fiorentino",
-      "fairProbability": 0.896,
-      "quotedDoubleChanceOdds": 1.045
-    },
-    {
-      "fixture": "Kuwait SC Kaifan v Al Salmiya SC Kuwait",
-      "competition": "Kuwait — Premier League",
+      "fixture": "Mash'al Mubarek v Neftchi Fergana",
+      "competition": "Uzbekistan — Super League",
       "federation": "AFC",
-      "commenceTime": "2026-12-01T16:35:00",
-      "favoriteTeam": "Kuwait SC Kaifan",
-      "fairProbability": 0.874,
-      "quotedDoubleChanceOdds": 1.05
+      "commenceTime": "2026-12-03T00:00:00",
+      "favoriteTeam": "Neftchi Fergana",
+      "fairProbability": 0.922,
+      "quotedDoubleChanceOdds": 1.023
     },
     {
-      "fixture": "Nykobing v Brondby",
-      "competition": "Denmark — Danish Cup",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:00:00",
-      "favoriteTeam": "Brondby",
-      "fairProbability": 0.873,
-      "quotedDoubleChanceOdds": 1.066
-    },
-    {
-      "fixture": "Dunfermline Athletic v Arbroath",
-      "competition": "Scotland — Championship",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Dunfermline Athletic",
-      "fairProbability": 0.87,
-      "quotedDoubleChanceOdds": 1.068
-    },
-    {
-      "fixture": "Ironi Kiryat Shmona v Maccabi Tel Aviv",
-      "competition": "Israel — Premier League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T18:00:00",
-      "favoriteTeam": "Maccabi Tel Aviv",
-      "fairProbability": 0.868,
-      "quotedDoubleChanceOdds": 1.06
-    },
-    {
-      "fixture": "Huddersfield v Stevenage",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Huddersfield",
-      "fairProbability": 0.856,
-      "quotedDoubleChanceOdds": 1.082
-    },
-    {
-      "fixture": "Plymouth v Bromley",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Plymouth",
-      "fairProbability": 0.854,
-      "quotedDoubleChanceOdds": 1.078
-    },
-    {
-      "fixture": "Real Potosi v Universitario de Vinto",
-      "competition": "Bolivia — Primera Division",
+      "fixture": "Atletico PR v Sao Paulo SP",
+      "competition": "Brazil — Serie A",
       "federation": "CONMEBOL",
-      "commenceTime": "2026-12-01T23:30:00",
-      "favoriteTeam": "Real Potosi",
-      "fairProbability": 0.828,
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Atletico PR",
+      "fairProbability": 0.856,
       "quotedDoubleChanceOdds": 1.106
     },
     {
-      "fixture": "Reading v Doncaster",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Reading",
-      "fairProbability": 0.826,
-      "quotedDoubleChanceOdds": 1.102
+      "fixture": "Vasco Da Gama RJ v Vitoria BA",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Vasco Da Gama RJ",
+      "fairProbability": 0.854,
+      "quotedDoubleChanceOdds": 1.108
     },
     {
-      "fixture": "Chesterfield v Exeter",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Chesterfield",
-      "fairProbability": 0.824,
-      "quotedDoubleChanceOdds": 1.124
+      "fixture": "Atletico Nacional v Santa Fe Bogota",
+      "competition": "Colombia — Categoria Primera A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T01:30:00",
+      "favoriteTeam": "Atletico Nacional",
+      "fairProbability": 0.842,
+      "quotedDoubleChanceOdds": 1.108
     },
     {
-      "fixture": "Grimsby v Colchester",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Grimsby",
+      "fixture": "Pakhtakor Tashkent v Sogdiana Jizzakh",
+      "competition": "Uzbekistan — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-03T09:00:00",
+      "favoriteTeam": "Pakhtakor Tashkent",
       "fairProbability": 0.814,
-      "quotedDoubleChanceOdds": 1.122
+      "quotedDoubleChanceOdds": 1.135
     },
     {
-      "fixture": "Blackpool v Luton",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Luton",
-      "fairProbability": 0.812,
-      "quotedDoubleChanceOdds": 1.136
-    },
-    {
-      "fixture": "Ballymena United v Larne",
-      "competition": "Northern Ireland — NIFL Premiership",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Larne",
-      "fairProbability": 0.801,
-      "quotedDoubleChanceOdds": 1.138
-    },
-    {
-      "fixture": "Radnik Bijeljina v Celik Zenica",
-      "competition": "Bosnia and Herzegovina — Premier League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T17:00:00",
-      "favoriteTeam": "Radnik Bijeljina",
-      "fairProbability": 0.798,
-      "quotedDoubleChanceOdds": 1.148
-    },
-    {
-      "fixture": "AEK Larnaca v AEL Limassol",
-      "competition": "Cyprus — First Division",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T17:00:00",
-      "favoriteTeam": "AEK Larnaca",
-      "fairProbability": 0.797,
-      "quotedDoubleChanceOdds": 1.152
-    },
-    {
-      "fixture": "Notts County v Wimbledon",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Notts County",
-      "fairProbability": 0.795,
+      "fixture": "Bragantino SP v Fluminense RJ",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bragantino SP",
+      "fairProbability": 0.81,
       "quotedDoubleChanceOdds": 1.158
     },
     {
-      "fixture": "York City v Shrewsbury",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "York City",
-      "fairProbability": 0.771,
-      "quotedDoubleChanceOdds": 1.182
+      "fixture": "Remo PA v Corinthians SP",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Corinthians SP",
+      "fairProbability": 0.806,
+      "quotedDoubleChanceOdds": 1.17
     },
     {
-      "fixture": "Mansfield v Stockport",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Stockport",
-      "fairProbability": 0.768,
-      "quotedDoubleChanceOdds": 1.182
+      "fixture": "Oriente Petrolero v Bolivar La Paz",
+      "competition": "Bolivia — Primera Division",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bolivar La Paz",
+      "fairProbability": 0.784,
+      "quotedDoubleChanceOdds": 1.164
     },
     {
-      "fixture": "SS San Giovanni v AC Juvenes Dogana",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "AC Juvenes Dogana",
-      "fairProbability": 0.758,
-      "quotedDoubleChanceOdds": 1.207
+      "fixture": "Gremio RS v Mirassol SP",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Gremio RS",
+      "fairProbability": 0.78,
+      "quotedDoubleChanceOdds": 1.212
     },
     {
-      "fixture": "Huesca v Girona",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T18:30:00",
-      "favoriteTeam": "Girona",
-      "fairProbability": 0.757,
-      "quotedDoubleChanceOdds": 1.228
+      "fixture": "Santos SP v Botafogo RJ",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Santos SP",
+      "fairProbability": 0.775,
+      "quotedDoubleChanceOdds": 1.216
     },
     {
-      "fixture": "Cambridge United v Leicester",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Leicester",
+      "fixture": "The Strongest La Paz v Nacional Potosi",
+      "competition": "Bolivia — Primera Division",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T22:30:00",
+      "favoriteTeam": "The Strongest La Paz",
+      "fairProbability": 0.76,
+      "quotedDoubleChanceOdds": 1.196
+    },
+    {
+      "fixture": "Bahia BA v Atletico MG",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bahia BA",
+      "fairProbability": 0.744,
+      "quotedDoubleChanceOdds": 1.268
+    },
+    {
+      "fixture": "Once Caldas v Independiente Medellin",
+      "competition": "Colombia — Categoria Primera A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T23:20:00",
+      "favoriteTeam": "Once Caldas",
       "fairProbability": 0.735,
-      "quotedDoubleChanceOdds": 1.244
-    },
-    {
-      "fixture": "Gillingham v Swindon",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Gillingham",
-      "fairProbability": 0.734,
       "quotedDoubleChanceOdds": 1.262
     },
     {
-      "fixture": "Crawley v Port Vale",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Port Vale",
-      "fairProbability": 0.733,
-      "quotedDoubleChanceOdds": 1.266
+      "fixture": "Recoleta v Sportivo Luqueno",
+      "competition": "Paraguay — Primera Division",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T22:00:00",
+      "favoriteTeam": "Sportivo Luqueno",
+      "fairProbability": 0.708,
+      "quotedDoubleChanceOdds": 1.298
     },
     {
-      "fixture": "Accrington v Crewe",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Accrington",
-      "fairProbability": 0.729,
-      "quotedDoubleChanceOdds": 1.276
-    },
-    {
-      "fixture": "Cartagena v Elche",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Elche",
-      "fairProbability": 0.728,
-      "quotedDoubleChanceOdds": 1.276
-    },
-    {
-      "fixture": "Bradford v Milton Keynes Dons",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Bradford",
-      "fairProbability": 0.725,
-      "quotedDoubleChanceOdds": 1.252
+      "fixture": "Cruzeiro MG v Internacional RS",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Cruzeiro MG",
+      "fairProbability": 0.696,
+      "quotedDoubleChanceOdds": 1.35
     }
   ],
   "winOrDraw_excluded": [],
   "straightWin": [
     {
-      "fixture": "SC Faetano v SS Folgore Falciano",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "SS Folgore Falciano",
-      "fairProbability": 0.839,
-      "quotedOdds": 1.08
+      "fixture": "Flamengo RJ v Chapecoense SC",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Flamengo RJ",
+      "fairProbability": 0.879,
+      "quotedOdds": 1.076
     },
     {
-      "fixture": "Inter v Genoa",
-      "competition": "Italy — Coppa Italy",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Inter",
-      "fairProbability": 0.77,
-      "quotedOdds": 1.218
-    },
-    {
-      "fixture": "Dunav Ruse v CSKA Sofia",
-      "competition": "Bulgaria — First PFL",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T16:30:00",
-      "favoriteTeam": "CSKA Sofia",
-      "fairProbability": 0.721,
-      "quotedOdds": 1.27
-    },
-    {
-      "fixture": "Numancia v Athletic Bilbao",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Athletic Bilbao",
-      "fairProbability": 0.714,
-      "quotedOdds": 1.316
-    },
-    {
-      "fixture": "SS Murata v FC Fiorentino",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "FC Fiorentino",
-      "fairProbability": 0.705,
-      "quotedOdds": 1.273
-    },
-    {
-      "fixture": "Nykobing v Brondby",
-      "competition": "Denmark — Danish Cup",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:00:00",
-      "favoriteTeam": "Brondby",
-      "fairProbability": 0.704,
-      "quotedOdds": 1.306
-    },
-    {
-      "fixture": "Ironi Kiryat Shmona v Maccabi Tel Aviv",
-      "competition": "Israel — Premier League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T18:00:00",
-      "favoriteTeam": "Maccabi Tel Aviv",
-      "fairProbability": 0.688,
-      "quotedOdds": 1.324
-    },
-    {
-      "fixture": "Kuwait SC Kaifan v Al Salmiya SC Kuwait",
-      "competition": "Kuwait — Premier League",
+      "fixture": "Mash'al Mubarek v Neftchi Fergana",
+      "competition": "Uzbekistan — Super League",
       "federation": "AFC",
-      "commenceTime": "2026-12-01T16:35:00",
-      "favoriteTeam": "Kuwait SC Kaifan",
-      "fairProbability": 0.686,
-      "quotedOdds": 1.308
+      "commenceTime": "2026-12-03T00:00:00",
+      "favoriteTeam": "Neftchi Fergana",
+      "fairProbability": 0.782,
+      "quotedOdds": 1.163
     },
     {
-      "fixture": "Dunfermline Athletic v Arbroath",
-      "competition": "Scotland — Championship",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Dunfermline Athletic",
-      "fairProbability": 0.659,
-      "quotedOdds": 1.374
-    },
-    {
-      "fixture": "Plymouth v Bromley",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Plymouth",
+      "fixture": "Vasco Da Gama RJ v Vitoria BA",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Vasco Da Gama RJ",
       "fairProbability": 0.65,
-      "quotedOdds": 1.43
+      "quotedOdds": 1.446
     },
     {
-      "fixture": "Huddersfield v Stevenage",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Huddersfield",
-      "fairProbability": 0.624,
-      "quotedOdds": 1.496
+      "fixture": "Atletico PR v Sao Paulo SP",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Atletico PR",
+      "fairProbability": 0.628,
+      "quotedOdds": 1.5
     },
     {
-      "fixture": "Reading v Doncaster",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Reading",
-      "fairProbability": 0.617,
-      "quotedOdds": 1.512
+      "fixture": "Atletico Nacional v Santa Fe Bogota",
+      "competition": "Colombia — Categoria Primera A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T01:30:00",
+      "favoriteTeam": "Atletico Nacional",
+      "fairProbability": 0.619,
+      "quotedOdds": 1.492
     },
     {
-      "fixture": "Real Potosi v Universitario de Vinto",
+      "fixture": "Pakhtakor Tashkent v Sogdiana Jizzakh",
+      "competition": "Uzbekistan — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-03T09:00:00",
+      "favoriteTeam": "Pakhtakor Tashkent",
+      "fairProbability": 0.587,
+      "quotedOdds": 1.565
+    },
+    {
+      "fixture": "Bragantino SP v Fluminense RJ",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bragantino SP",
+      "fairProbability": 0.583,
+      "quotedOdds": 1.614
+    },
+    {
+      "fixture": "Oriente Petrolero v Bolivar La Paz",
       "competition": "Bolivia — Primera Division",
       "federation": "CONMEBOL",
-      "commenceTime": "2026-12-01T23:30:00",
-      "favoriteTeam": "Real Potosi",
-      "fairProbability": 0.614,
-      "quotedOdds": 1.458
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bolivar La Paz",
+      "fairProbability": 0.547,
+      "quotedOdds": 1.632
     },
     {
-      "fixture": "Blackpool v Luton",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Luton",
-      "fairProbability": 0.598,
-      "quotedOdds": 1.56
-    },
-    {
-      "fixture": "Chesterfield v Exeter",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Chesterfield",
-      "fairProbability": 0.595,
-      "quotedOdds": 1.526
-    },
-    {
-      "fixture": "Grimsby v Colchester",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Grimsby",
-      "fairProbability": 0.593,
-      "quotedOdds": 1.532
-    },
-    {
-      "fixture": "Ballymena United v Larne",
-      "competition": "Northern Ireland — NIFL Premiership",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Larne",
-      "fairProbability": 0.563,
-      "quotedOdds": 1.606
-    },
-    {
-      "fixture": "AEK Larnaca v AEL Limassol",
-      "competition": "Cyprus — First Division",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T17:00:00",
-      "favoriteTeam": "AEK Larnaca",
+      "fixture": "Santos SP v Botafogo RJ",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Santos SP",
       "fairProbability": 0.543,
-      "quotedOdds": 1.648
+      "quotedOdds": 1.73
     },
     {
-      "fixture": "Mansfield v Stockport",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Stockport",
-      "fairProbability": 0.529,
-      "quotedOdds": 1.762
+      "fixture": "Remo PA v Corinthians SP",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Corinthians SP",
+      "fairProbability": 0.54,
+      "quotedOdds": 1.746
     },
     {
-      "fixture": "Radnik Bijeljina v Celik Zenica",
-      "competition": "Bosnia and Herzegovina — Premier League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T17:00:00",
-      "favoriteTeam": "Radnik Bijeljina",
-      "fairProbability": 0.528,
-      "quotedOdds": 1.7
+      "fixture": "The Strongest La Paz v Nacional Potosi",
+      "competition": "Bolivia — Primera Division",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T22:30:00",
+      "favoriteTeam": "The Strongest La Paz",
+      "fairProbability": 0.53,
+      "quotedOdds": 1.69
     },
     {
-      "fixture": "Notts County v Wimbledon",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Notts County",
-      "fairProbability": 0.526,
-      "quotedOdds": 1.768
+      "fixture": "Gremio RS v Mirassol SP",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Gremio RS",
+      "fairProbability": 0.518,
+      "quotedOdds": 1.818
     },
     {
-      "fixture": "York City v Shrewsbury",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "York City",
-      "fairProbability": 0.52,
-      "quotedOdds": 1.756
+      "fixture": "Bahia BA v Atletico MG",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Bahia BA",
+      "fairProbability": 0.503,
+      "quotedOdds": 1.878
     },
     {
-      "fixture": "SS San Giovanni v AC Juvenes Dogana",
-      "competition": "San Marino — Campionato Sammarinese",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:15:00",
-      "favoriteTeam": "AC Juvenes Dogana",
-      "fairProbability": 0.501,
-      "quotedOdds": 1.793
+      "fixture": "Once Caldas v Independiente Medellin",
+      "competition": "Colombia — Categoria Primera A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T23:20:00",
+      "favoriteTeam": "Once Caldas",
+      "fairProbability": 0.452,
+      "quotedOdds": 2.04
     },
     {
-      "fixture": "Huesca v Girona",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T18:30:00",
-      "favoriteTeam": "Girona",
-      "fairProbability": 0.478,
-      "quotedOdds": 1.97
+      "fixture": "Recoleta v Sportivo Luqueno",
+      "competition": "Paraguay — Primera Division",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-02T22:00:00",
+      "favoriteTeam": "Sportivo Luqueno",
+      "fairProbability": 0.448,
+      "quotedOdds": 2.048
     },
     {
-      "fixture": "Cambridge United v Leicester",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Leicester",
-      "fairProbability": 0.476,
-      "quotedOdds": 1.96
-    },
-    {
-      "fixture": "Gillingham v Swindon",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Gillingham",
-      "fairProbability": 0.47,
-      "quotedOdds": 1.942
-    },
-    {
-      "fixture": "Cartagena v Elche",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T20:00:00",
-      "favoriteTeam": "Elche",
-      "fairProbability": 0.469,
-      "quotedOdds": 2.004
-    },
-    {
-      "fixture": "Crawley v Port Vale",
-      "competition": "England — League Two",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Port Vale",
-      "fairProbability": 0.462,
-      "quotedOdds": 1.974
-    },
-    {
-      "fixture": "Bradford v Milton Keynes Dons",
-      "competition": "England — League One",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:45:00",
-      "favoriteTeam": "Bradford",
-      "fairProbability": 0.458,
-      "quotedOdds": 2.032
-    },
-    {
-      "fixture": "Albacete v Las Palmas",
-      "competition": "Spain — Copa del Rey",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-01T19:00:00",
-      "favoriteTeam": "Albacete",
-      "fairProbability": 0.453,
-      "quotedOdds": 2.082
+      "fixture": "Cruzeiro MG v Internacional RS",
+      "competition": "Brazil — Serie A",
+      "federation": "CONMEBOL",
+      "commenceTime": "2026-12-03T00:30:00",
+      "favoriteTeam": "Cruzeiro MG",
+      "fairProbability": 0.443,
+      "quotedOdds": 2.122
     }
   ],
   "straightWin_excluded": []
