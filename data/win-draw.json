@@ -1,299 +1,263 @@
 {
-  "generatedAt": "2026-12-02T21:35:43.975Z",
+  "generatedAt": "2026-12-04T00:59:33.373Z",
   "source": "Football Prediction API (boggio-analytics, via RapidAPI) — single-source model odds, not a multi-bookmaker median",
-  "quotaUsed": 28,
-  "quotaRemaining": 72,
+  "quotaUsed": 29,
+  "quotaRemaining": 71,
   "winOrDraw": [
     {
-      "fixture": "Flamengo RJ v Chapecoense SC",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Flamengo RJ",
-      "fairProbability": 0.957,
-      "quotedDoubleChanceOdds": 1.01
-    },
-    {
-      "fixture": "Mash'al Mubarek v Neftchi Fergana",
-      "competition": "Uzbekistan — Super League",
+      "fixture": "Persik Kediri v Isenmulang Kalteng",
+      "competition": "Indonesia — Super League",
       "federation": "AFC",
-      "commenceTime": "2026-12-03T00:00:00",
-      "favoriteTeam": "Neftchi Fergana",
-      "fairProbability": 0.922,
-      "quotedDoubleChanceOdds": 1.023
+      "commenceTime": "2026-12-04T08:30:00",
+      "favoriteTeam": "Persik Kediri",
+      "fairProbability": 0.858,
+      "quotedDoubleChanceOdds": 1.074
     },
     {
-      "fixture": "Atletico PR v Sao Paulo SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Atletico PR",
+      "fixture": "Bali United v PSM Makassar",
+      "competition": "Indonesia — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T08:30:00",
+      "favoriteTeam": "Bali United",
       "fairProbability": 0.856,
-      "quotedDoubleChanceOdds": 1.106
+      "quotedDoubleChanceOdds": 1.07
     },
     {
-      "fixture": "Vasco Da Gama RJ v Vitoria BA",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Vasco Da Gama RJ",
-      "fairProbability": 0.854,
-      "quotedDoubleChanceOdds": 1.108
-    },
-    {
-      "fixture": "Atletico Nacional v Santa Fe Bogota",
-      "competition": "Colombia — Categoria Primera A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T01:30:00",
-      "favoriteTeam": "Atletico Nacional",
-      "fairProbability": 0.842,
-      "quotedDoubleChanceOdds": 1.108
-    },
-    {
-      "fixture": "Pakhtakor Tashkent v Sogdiana Jizzakh",
-      "competition": "Uzbekistan — Super League",
+      "fixture": "Dewa United Banten v Madura United",
+      "competition": "Indonesia — Super League",
       "federation": "AFC",
-      "commenceTime": "2026-12-03T09:00:00",
-      "favoriteTeam": "Pakhtakor Tashkent",
-      "fairProbability": 0.814,
-      "quotedDoubleChanceOdds": 1.135
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Dewa United Banten",
+      "fairProbability": 0.853,
+      "quotedDoubleChanceOdds": 1.07
     },
     {
-      "fixture": "Bragantino SP v Fluminense RJ",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bragantino SP",
-      "fairProbability": 0.81,
-      "quotedDoubleChanceOdds": 1.158
-    },
-    {
-      "fixture": "Remo PA v Corinthians SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Corinthians SP",
-      "fairProbability": 0.806,
+      "fixture": "Neom SC v Al-Kholood Club",
+      "competition": "Saudi Arabia — Professional League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:40:00",
+      "favoriteTeam": "Neom SC",
+      "fairProbability": 0.796,
       "quotedDoubleChanceOdds": 1.17
     },
     {
-      "fixture": "Oriente Petrolero v Bolivar La Paz",
-      "competition": "Bolivia — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bolivar La Paz",
-      "fairProbability": 0.784,
-      "quotedDoubleChanceOdds": 1.164
+      "fixture": "Odisha FC v Bengaluru FC",
+      "competition": "India — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T11:30:00",
+      "favoriteTeam": "Bengaluru FC",
+      "fairProbability": 0.787,
+      "quotedDoubleChanceOdds": 1.156
     },
     {
-      "fixture": "Gremio RS v Mirassol SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Gremio RS",
+      "fixture": "Al-Khaleej Saihat v Al-Ittihad Jeddah",
+      "competition": "Saudi Arabia — Professional League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:55:00",
+      "favoriteTeam": "Al-Ittihad Jeddah",
       "fairProbability": 0.78,
-      "quotedDoubleChanceOdds": 1.212
+      "quotedDoubleChanceOdds": 1.198
     },
     {
-      "fixture": "Santos SP v Botafogo RJ",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Santos SP",
-      "fairProbability": 0.775,
-      "quotedDoubleChanceOdds": 1.216
+      "fixture": "Dila Gori v Spaeri",
+      "competition": "Georgia — Premier Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T09:30:00",
+      "favoriteTeam": "Dila Gori",
+      "fairProbability": 0.745,
+      "quotedDoubleChanceOdds": 1.2
     },
     {
-      "fixture": "The Strongest La Paz v Nacional Potosi",
-      "competition": "Bolivia — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T22:30:00",
-      "favoriteTeam": "The Strongest La Paz",
-      "fairProbability": 0.76,
-      "quotedDoubleChanceOdds": 1.196
+      "fixture": "Rayong FC v Sukhothai FC",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Rayong FC",
+      "fairProbability": 0.739,
+      "quotedDoubleChanceOdds": 1.232
     },
     {
-      "fixture": "Bahia BA v Atletico MG",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bahia BA",
-      "fairProbability": 0.744,
-      "quotedDoubleChanceOdds": 1.268
-    },
-    {
-      "fixture": "Once Caldas v Independiente Medellin",
-      "competition": "Colombia — Categoria Primera A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T23:20:00",
-      "favoriteTeam": "Once Caldas",
+      "fixture": "Cong An Ho Chi Minh City v Nam Dinh FC",
+      "competition": "Vietnam — V.League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T11:00:00",
+      "favoriteTeam": "Nam Dinh FC",
       "fairProbability": 0.735,
-      "quotedDoubleChanceOdds": 1.262
+      "quotedDoubleChanceOdds": 1.245
     },
     {
-      "fixture": "Recoleta v Sportivo Luqueno",
-      "competition": "Paraguay — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T22:00:00",
-      "favoriteTeam": "Sportivo Luqueno",
-      "fairProbability": 0.708,
-      "quotedDoubleChanceOdds": 1.298
+      "fixture": "Persepolis Tehran v Sepahan Isfahan",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:45:00",
+      "favoriteTeam": "Persepolis Tehran",
+      "fairProbability": 0.687,
+      "quotedDoubleChanceOdds": 1.31
     },
     {
-      "fixture": "Cruzeiro MG v Internacional RS",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Cruzeiro MG",
-      "fairProbability": 0.696,
-      "quotedDoubleChanceOdds": 1.35
+      "fixture": "Slavia Sofia v Botev Vratsa",
+      "competition": "Bulgaria — First PFL",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T10:30:00",
+      "favoriteTeam": "Slavia Sofia",
+      "fairProbability": 0.686,
+      "quotedDoubleChanceOdds": 1.346
+    },
+    {
+      "fixture": "Metalist Kharkov v Kulykiv-Bilka",
+      "competition": "Ukraine — First League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T10:00:00",
+      "favoriteTeam": "Metalist Kharkov",
+      "fairProbability": 0.685,
+      "quotedDoubleChanceOdds": 1.337
+    },
+    {
+      "fixture": "Mladost Donja Gorica v Bokelj Kotor",
+      "competition": "Montenegro — Prva Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Mladost Donja Gorica",
+      "fairProbability": 0.683,
+      "quotedDoubleChanceOdds": 1.33
+    },
+    {
+      "fixture": "Nassaji Mazandaran v Chadormalou Ardakan",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:30:00",
+      "favoriteTeam": "Nassaji Mazandaran",
+      "fairProbability": 0.669,
+      "quotedDoubleChanceOdds": 1.357
     }
   ],
   "winOrDraw_excluded": [],
   "straightWin": [
     {
-      "fixture": "Flamengo RJ v Chapecoense SC",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Flamengo RJ",
-      "fairProbability": 0.879,
-      "quotedOdds": 1.076
-    },
-    {
-      "fixture": "Mash'al Mubarek v Neftchi Fergana",
-      "competition": "Uzbekistan — Super League",
+      "fixture": "Bali United v PSM Makassar",
+      "competition": "Indonesia — Super League",
       "federation": "AFC",
-      "commenceTime": "2026-12-03T00:00:00",
-      "favoriteTeam": "Neftchi Fergana",
-      "fairProbability": 0.782,
-      "quotedOdds": 1.163
+      "commenceTime": "2026-12-04T08:30:00",
+      "favoriteTeam": "Bali United",
+      "fairProbability": 0.664,
+      "quotedOdds": 1.345
     },
     {
-      "fixture": "Vasco Da Gama RJ v Vitoria BA",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Vasco Da Gama RJ",
+      "fixture": "Persik Kediri v Isenmulang Kalteng",
+      "competition": "Indonesia — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T08:30:00",
+      "favoriteTeam": "Persik Kediri",
+      "fairProbability": 0.652,
+      "quotedOdds": 1.372
+    },
+    {
+      "fixture": "Dewa United Banten v Madura United",
+      "competition": "Indonesia — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Dewa United Banten",
       "fairProbability": 0.65,
-      "quotedOdds": 1.446
+      "quotedOdds": 1.375
     },
     {
-      "fixture": "Atletico PR v Sao Paulo SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Atletico PR",
-      "fairProbability": 0.628,
-      "quotedOdds": 1.5
-    },
-    {
-      "fixture": "Atletico Nacional v Santa Fe Bogota",
-      "competition": "Colombia — Categoria Primera A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T01:30:00",
-      "favoriteTeam": "Atletico Nacional",
-      "fairProbability": 0.619,
-      "quotedOdds": 1.492
-    },
-    {
-      "fixture": "Pakhtakor Tashkent v Sogdiana Jizzakh",
-      "competition": "Uzbekistan — Super League",
+      "fixture": "Neom SC v Al-Kholood Club",
+      "competition": "Saudi Arabia — Professional League",
       "federation": "AFC",
-      "commenceTime": "2026-12-03T09:00:00",
-      "favoriteTeam": "Pakhtakor Tashkent",
-      "fairProbability": 0.587,
-      "quotedOdds": 1.565
+      "commenceTime": "2026-12-04T12:40:00",
+      "favoriteTeam": "Neom SC",
+      "fairProbability": 0.558,
+      "quotedOdds": 1.664
     },
     {
-      "fixture": "Bragantino SP v Fluminense RJ",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bragantino SP",
-      "fairProbability": 0.583,
-      "quotedOdds": 1.614
-    },
-    {
-      "fixture": "Oriente Petrolero v Bolivar La Paz",
-      "competition": "Bolivia — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bolivar La Paz",
-      "fairProbability": 0.547,
-      "quotedOdds": 1.632
-    },
-    {
-      "fixture": "Santos SP v Botafogo RJ",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Santos SP",
-      "fairProbability": 0.543,
-      "quotedOdds": 1.73
-    },
-    {
-      "fixture": "Remo PA v Corinthians SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Corinthians SP",
-      "fairProbability": 0.54,
-      "quotedOdds": 1.746
-    },
-    {
-      "fixture": "The Strongest La Paz v Nacional Potosi",
-      "competition": "Bolivia — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T22:30:00",
-      "favoriteTeam": "The Strongest La Paz",
-      "fairProbability": 0.53,
+      "fixture": "Al-Khaleej Saihat v Al-Ittihad Jeddah",
+      "competition": "Saudi Arabia — Professional League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:55:00",
+      "favoriteTeam": "Al-Ittihad Jeddah",
+      "fairProbability": 0.549,
       "quotedOdds": 1.69
     },
     {
-      "fixture": "Gremio RS v Mirassol SP",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Gremio RS",
-      "fairProbability": 0.518,
-      "quotedOdds": 1.818
+      "fixture": "Odisha FC v Bengaluru FC",
+      "competition": "India — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T11:30:00",
+      "favoriteTeam": "Bengaluru FC",
+      "fairProbability": 0.531,
+      "quotedOdds": 1.712
     },
     {
-      "fixture": "Bahia BA v Atletico MG",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Bahia BA",
-      "fairProbability": 0.503,
-      "quotedOdds": 1.878
+      "fixture": "Dila Gori v Spaeri",
+      "competition": "Georgia — Premier Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T09:30:00",
+      "favoriteTeam": "Dila Gori",
+      "fairProbability": 0.485,
+      "quotedOdds": 1.855
     },
     {
-      "fixture": "Once Caldas v Independiente Medellin",
-      "competition": "Colombia — Categoria Primera A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T23:20:00",
-      "favoriteTeam": "Once Caldas",
-      "fairProbability": 0.452,
-      "quotedOdds": 2.04
+      "fixture": "Rayong FC v Sukhothai FC",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Rayong FC",
+      "fairProbability": 0.483,
+      "quotedOdds": 1.852
     },
     {
-      "fixture": "Recoleta v Sportivo Luqueno",
-      "competition": "Paraguay — Primera Division",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-02T22:00:00",
-      "favoriteTeam": "Sportivo Luqueno",
-      "fairProbability": 0.448,
-      "quotedOdds": 2.048
+      "fixture": "Cong An Ho Chi Minh City v Nam Dinh FC",
+      "competition": "Vietnam — V.League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T11:00:00",
+      "favoriteTeam": "Nam Dinh FC",
+      "fairProbability": 0.457,
+      "quotedOdds": 1.957
     },
     {
-      "fixture": "Cruzeiro MG v Internacional RS",
-      "competition": "Brazil — Serie A",
-      "federation": "CONMEBOL",
-      "commenceTime": "2026-12-03T00:30:00",
-      "favoriteTeam": "Cruzeiro MG",
-      "fairProbability": 0.443,
-      "quotedOdds": 2.122
+      "fixture": "Metalist Kharkov v Kulykiv-Bilka",
+      "competition": "Ukraine — First League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T10:00:00",
+      "favoriteTeam": "Metalist Kharkov",
+      "fairProbability": 0.404,
+      "quotedOdds": 2.227
+    },
+    {
+      "fixture": "Persepolis Tehran v Sepahan Isfahan",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:45:00",
+      "favoriteTeam": "Persepolis Tehran",
+      "fairProbability": 0.39,
+      "quotedOdds": 2.27
+    },
+    {
+      "fixture": "Slavia Sofia v Botev Vratsa",
+      "competition": "Bulgaria — First PFL",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T10:30:00",
+      "favoriteTeam": "Slavia Sofia",
+      "fairProbability": 0.384,
+      "quotedOdds": 2.394
+    },
+    {
+      "fixture": "Mladost Donja Gorica v Bokelj Kotor",
+      "competition": "Montenegro — Prva Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-04T12:00:00",
+      "favoriteTeam": "Mladost Donja Gorica",
+      "fairProbability": 0.38,
+      "quotedOdds": 2.367
+    },
+    {
+      "fixture": "Nassaji Mazandaran v Chadormalou Ardakan",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-04T12:30:00",
+      "favoriteTeam": "Nassaji Mazandaran",
+      "fairProbability": 0.337,
+      "quotedOdds": 2.653
     }
   ],
   "straightWin_excluded": []
