@@ -1,263 +1,551 @@
 {
-  "generatedAt": "2026-12-04T00:59:33.373Z",
+  "generatedAt": "2026-12-05T07:33:32.895Z",
   "source": "Football Prediction API (boggio-analytics, via RapidAPI) — single-source model odds, not a multi-bookmaker median",
-  "quotaUsed": 29,
-  "quotaRemaining": 71,
+  "quotaUsed": 1,
+  "quotaRemaining": 99,
   "winOrDraw": [
     {
-      "fixture": "Persik Kediri v Isenmulang Kalteng",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T08:30:00",
-      "favoriteTeam": "Persik Kediri",
-      "fairProbability": 0.858,
-      "quotedDoubleChanceOdds": 1.074
-    },
-    {
-      "fixture": "Bali United v PSM Makassar",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T08:30:00",
-      "favoriteTeam": "Bali United",
-      "fairProbability": 0.856,
-      "quotedDoubleChanceOdds": 1.07
-    },
-    {
-      "fixture": "Dewa United Banten v Madura United",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Dewa United Banten",
-      "fairProbability": 0.853,
-      "quotedDoubleChanceOdds": 1.07
-    },
-    {
-      "fixture": "Neom SC v Al-Kholood Club",
-      "competition": "Saudi Arabia — Professional League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:40:00",
-      "favoriteTeam": "Neom SC",
-      "fairProbability": 0.796,
-      "quotedDoubleChanceOdds": 1.17
-    },
-    {
-      "fixture": "Odisha FC v Bengaluru FC",
-      "competition": "India — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T11:30:00",
-      "favoriteTeam": "Bengaluru FC",
-      "fairProbability": 0.787,
-      "quotedDoubleChanceOdds": 1.156
-    },
-    {
-      "fixture": "Al-Khaleej Saihat v Al-Ittihad Jeddah",
-      "competition": "Saudi Arabia — Professional League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:55:00",
-      "favoriteTeam": "Al-Ittihad Jeddah",
-      "fairProbability": 0.78,
-      "quotedDoubleChanceOdds": 1.198
-    },
-    {
-      "fixture": "Dila Gori v Spaeri",
-      "competition": "Georgia — Premier Liga",
+      "fixture": "SC Faetano v SP Tre Penne",
+      "competition": "San Marino — Campionato Sammarinese",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T09:30:00",
-      "favoriteTeam": "Dila Gori",
-      "fairProbability": 0.745,
-      "quotedDoubleChanceOdds": 1.2
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "SP Tre Penne",
+      "fairProbability": 0.954,
+      "quotedDoubleChanceOdds": 1.01
     },
     {
-      "fixture": "Rayong FC v Sukhothai FC",
-      "competition": "Thailand — Thai League 1",
+      "fixture": "Maccabi Tel Aviv v Ironi Tiberias",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T13:00:00",
+      "favoriteTeam": "Maccabi Tel Aviv",
+      "fairProbability": 0.945,
+      "quotedDoubleChanceOdds": 1.017
+    },
+    {
+      "fixture": "Nacional v Benfica",
+      "competition": "Portugal — Primeira Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "Benfica",
+      "fairProbability": 0.942,
+      "quotedDoubleChanceOdds": 1.015
+    },
+    {
+      "fixture": "Al Shabab SC Kuwait v Kuwait SC Kaifan",
+      "competition": "Kuwait — Premier League",
       "federation": "AFC",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Rayong FC",
-      "fairProbability": 0.739,
-      "quotedDoubleChanceOdds": 1.232
+      "commenceTime": "2026-12-05T14:20:00",
+      "favoriteTeam": "Kuwait SC Kaifan",
+      "fairProbability": 0.94,
+      "quotedDoubleChanceOdds": 1.015
     },
     {
-      "fixture": "Cong An Ho Chi Minh City v Nam Dinh FC",
-      "competition": "Vietnam — V.League 1",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T11:00:00",
-      "favoriteTeam": "Nam Dinh FC",
-      "fairProbability": 0.735,
-      "quotedDoubleChanceOdds": 1.245
-    },
-    {
-      "fixture": "Persepolis Tehran v Sepahan Isfahan",
-      "competition": "Iran — Pro League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:45:00",
-      "favoriteTeam": "Persepolis Tehran",
-      "fairProbability": 0.687,
-      "quotedDoubleChanceOdds": 1.31
-    },
-    {
-      "fixture": "Slavia Sofia v Botev Vratsa",
+      "fixture": "CSKA Sofia v Septemvri Sofia",
       "competition": "Bulgaria — First PFL",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T10:30:00",
-      "favoriteTeam": "Slavia Sofia",
-      "fairProbability": 0.686,
-      "quotedDoubleChanceOdds": 1.346
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "CSKA Sofia",
+      "fairProbability": 0.939,
+      "quotedDoubleChanceOdds": 1.027
     },
     {
-      "fixture": "Metalist Kharkov v Kulykiv-Bilka",
-      "competition": "Ukraine — First League",
+      "fixture": "Inter Kashi v Mohun Bagan AC",
+      "competition": "India — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Mohun Bagan AC",
+      "fairProbability": 0.929,
+      "quotedDoubleChanceOdds": 1.033
+    },
+    {
+      "fixture": "Mamelodi Sundowns v Polokwane City",
+      "competition": "South Africa — Premier Soccer League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-05T16:00:00",
+      "favoriteTeam": "Mamelodi Sundowns",
+      "fairProbability": 0.925,
+      "quotedDoubleChanceOdds": 1.03
+    },
+    {
+      "fixture": "Sheriff Tiraspol v Dacia Buiucani",
+      "competition": "Moldova — Super Liga",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T10:00:00",
-      "favoriteTeam": "Metalist Kharkov",
-      "fairProbability": 0.685,
-      "quotedDoubleChanceOdds": 1.337
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Sheriff Tiraspol",
+      "fairProbability": 0.924,
+      "quotedDoubleChanceOdds": 1.005
     },
     {
-      "fixture": "Mladost Donja Gorica v Bokelj Kotor",
+      "fixture": "Celtic v Saint Johnstone",
+      "competition": "Scotland — Premiership",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Celtic",
+      "fairProbability": 0.921,
+      "quotedDoubleChanceOdds": 1.022
+    },
+    {
+      "fixture": "Middlesbrough v Derby County",
+      "competition": "England — Championship",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T12:30:00",
+      "favoriteTeam": "Middlesbrough",
+      "fairProbability": 0.92,
+      "quotedDoubleChanceOdds": 1.032
+    },
+    {
+      "fixture": "Willem II Tilburg v Feyenoord",
+      "competition": "Netherlands — Eredivisie",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "Feyenoord",
+      "fairProbability": 0.919,
+      "quotedDoubleChanceOdds": 1.03
+    },
+    {
+      "fixture": "Sutjeska Niksic v Arsenal Tivat",
       "competition": "Montenegro — Prva Liga",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Mladost Donja Gorica",
-      "fairProbability": 0.683,
-      "quotedDoubleChanceOdds": 1.33
+      "commenceTime": "2026-12-05T12:00:00",
+      "favoriteTeam": "Sutjeska Niksic",
+      "fairProbability": 0.917,
+      "quotedDoubleChanceOdds": 1.03
     },
     {
-      "fixture": "Nassaji Mazandaran v Chadormalou Ardakan",
-      "competition": "Iran — Pro League",
+      "fixture": "Ross County v East Fife",
+      "competition": "Scotland — League One",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Ross County",
+      "fairProbability": 0.915,
+      "quotedDoubleChanceOdds": 1.033
+    },
+    {
+      "fixture": "Al-Muharraq v A'Ali CSC",
+      "competition": "Bahrain — Premier League",
       "federation": "AFC",
-      "commenceTime": "2026-12-04T12:30:00",
-      "favoriteTeam": "Nassaji Mazandaran",
-      "fairProbability": 0.669,
-      "quotedDoubleChanceOdds": 1.357
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Al-Muharraq",
+      "fairProbability": 0.91,
+      "quotedDoubleChanceOdds": 1.03
+    },
+    {
+      "fixture": "Bangkok United v Pattani FC",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T12:00:00",
+      "favoriteTeam": "Bangkok United",
+      "fairProbability": 0.906,
+      "quotedDoubleChanceOdds": 1.035
+    },
+    {
+      "fixture": "Aalesunds v Bodo Glimt",
+      "competition": "Norway — Eliteserien",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Bodo Glimt",
+      "fairProbability": 0.904,
+      "quotedDoubleChanceOdds": 1.054
+    },
+    {
+      "fixture": "The New Saints v Pen-y-Bont FC",
+      "competition": "Wales — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T17:15:00",
+      "favoriteTeam": "The New Saints",
+      "fairProbability": 0.893,
+      "quotedDoubleChanceOdds": 1.046
+    },
+    {
+      "fixture": "Bayer Leverkusen v Borussia M'gladbach",
+      "competition": "Germany — Bundesliga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:30:00",
+      "favoriteTeam": "Bayer Leverkusen",
+      "fairProbability": 0.889,
+      "quotedDoubleChanceOdds": 1.066
+    },
+    {
+      "fixture": "Polissya Zhytomyr v Epitsentr Kamianets-Podilskyi",
+      "competition": "Ukraine — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Polissya Zhytomyr",
+      "fairProbability": 0.883,
+      "quotedDoubleChanceOdds": 1.065
+    },
+    {
+      "fixture": "Bournemouth v Hull City",
+      "competition": "England — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Bournemouth",
+      "fairProbability": 0.881,
+      "quotedDoubleChanceOdds": 1.072
+    },
+    {
+      "fixture": "Karpaty Lviv v Obolon Kiev",
+      "competition": "Ukraine — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Karpaty Lviv",
+      "fairProbability": 0.878,
+      "quotedDoubleChanceOdds": 1.066
+    },
+    {
+      "fixture": "FC Blau-Weiss Linz v Schwarz-Weiss Bregenz",
+      "competition": "Austria — Second League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T16:30:00",
+      "favoriteTeam": "FC Blau-Weiss Linz",
+      "fairProbability": 0.878,
+      "quotedDoubleChanceOdds": 1.058
+    },
+    {
+      "fixture": "Santa Clara v Porto",
+      "competition": "Portugal — Primeira Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T18:00:00",
+      "favoriteTeam": "Porto",
+      "fairProbability": 0.878,
+      "quotedDoubleChanceOdds": 1.072
+    },
+    {
+      "fixture": "Crvena zvezda Belgrade v Zeleznicar Pancevo",
+      "competition": "Serbia — SuperLiga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Crvena zvezda Belgrade",
+      "fairProbability": 0.873,
+      "quotedDoubleChanceOdds": 1.082
+    },
+    {
+      "fixture": "FC Sochi v Leningradets Leningrad Oblast",
+      "competition": "Russia — First League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "FC Sochi",
+      "fairProbability": 0.87,
+      "quotedDoubleChanceOdds": 1.06
+    },
+    {
+      "fixture": "Chonburi v Rasisalai United",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Chonburi",
+      "fairProbability": 0.869,
+      "quotedDoubleChanceOdds": 1.056
+    },
+    {
+      "fixture": "Lille v Auxerre",
+      "competition": "France — Ligue 1",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T16:15:00",
+      "favoriteTeam": "Lille",
+      "fairProbability": 0.869,
+      "quotedDoubleChanceOdds": 1.088
+    },
+    {
+      "fixture": "APOEL Nicosia v Olympiakos Nicosia",
+      "competition": "Cyprus — First Division",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T16:00:00",
+      "favoriteTeam": "APOEL Nicosia",
+      "fairProbability": 0.868,
+      "quotedDoubleChanceOdds": 1.07
+    },
+    {
+      "fixture": "Modena v Arezzo",
+      "competition": "Italy — Serie B",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Modena",
+      "fairProbability": 0.866,
+      "quotedDoubleChanceOdds": 1.078
+    },
+    {
+      "fixture": "Al Arabi SC Kuwait v Al Sahel SC Abu Halifa",
+      "competition": "Kuwait — Premier League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T16:35:00",
+      "favoriteTeam": "Al Arabi SC Kuwait",
+      "fairProbability": 0.865,
+      "quotedDoubleChanceOdds": 1.058
     }
   ],
   "winOrDraw_excluded": [],
   "straightWin": [
     {
-      "fixture": "Bali United v PSM Makassar",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T08:30:00",
-      "favoriteTeam": "Bali United",
-      "fairProbability": 0.664,
-      "quotedOdds": 1.345
+      "fixture": "Maccabi Tel Aviv v Ironi Tiberias",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T13:00:00",
+      "favoriteTeam": "Maccabi Tel Aviv",
+      "fairProbability": 0.847,
+      "quotedOdds": 1.085
     },
     {
-      "fixture": "Persik Kediri v Isenmulang Kalteng",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T08:30:00",
-      "favoriteTeam": "Persik Kediri",
-      "fairProbability": 0.652,
-      "quotedOdds": 1.372
+      "fixture": "SC Faetano v SP Tre Penne",
+      "competition": "San Marino — Campionato Sammarinese",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "SP Tre Penne",
+      "fairProbability": 0.842,
+      "quotedOdds": 1.055
     },
     {
-      "fixture": "Dewa United Banten v Madura United",
-      "competition": "Indonesia — Super League",
+      "fixture": "Nacional v Benfica",
+      "competition": "Portugal — Primeira Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "Benfica",
+      "fairProbability": 0.832,
+      "quotedOdds": 1.146
+    },
+    {
+      "fixture": "Al Shabab SC Kuwait v Kuwait SC Kaifan",
+      "competition": "Kuwait — Premier League",
       "federation": "AFC",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Dewa United Banten",
-      "fairProbability": 0.65,
+      "commenceTime": "2026-12-05T14:20:00",
+      "favoriteTeam": "Kuwait SC Kaifan",
+      "fairProbability": 0.831,
+      "quotedOdds": 1.09
+    },
+    {
+      "fixture": "CSKA Sofia v Septemvri Sofia",
+      "competition": "Bulgaria — First PFL",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "CSKA Sofia",
+      "fairProbability": 0.816,
+      "quotedOdds": 1.128
+    },
+    {
+      "fixture": "Willem II Tilburg v Feyenoord",
+      "competition": "Netherlands — Eredivisie",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:30:00",
+      "favoriteTeam": "Feyenoord",
+      "fairProbability": 0.796,
+      "quotedOdds": 1.192
+    },
+    {
+      "fixture": "Inter Kashi v Mohun Bagan AC",
+      "competition": "India — Super League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Mohun Bagan AC",
+      "fairProbability": 0.794,
+      "quotedOdds": 1.15
+    },
+    {
+      "fixture": "Celtic v Saint Johnstone",
+      "competition": "Scotland — Premiership",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Celtic",
+      "fairProbability": 0.793,
+      "quotedOdds": 1.184
+    },
+    {
+      "fixture": "Middlesbrough v Derby County",
+      "competition": "England — Championship",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T12:30:00",
+      "favoriteTeam": "Middlesbrough",
+      "fairProbability": 0.78,
+      "quotedOdds": 1.21
+    },
+    {
+      "fixture": "Ross County v East Fife",
+      "competition": "Scotland — League One",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Ross County",
+      "fairProbability": 0.776,
+      "quotedOdds": 1.168
+    },
+    {
+      "fixture": "Aalesunds v Bodo Glimt",
+      "competition": "Norway — Eliteserien",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Bodo Glimt",
+      "fairProbability": 0.775,
+      "quotedOdds": 1.212
+    },
+    {
+      "fixture": "Mamelodi Sundowns v Polokwane City",
+      "competition": "South Africa — Premier Soccer League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-05T16:00:00",
+      "favoriteTeam": "Mamelodi Sundowns",
+      "fairProbability": 0.767,
+      "quotedOdds": 1.19
+    },
+    {
+      "fixture": "Sheriff Tiraspol v Dacia Buiucani",
+      "competition": "Moldova — Super Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Sheriff Tiraspol",
+      "fairProbability": 0.76,
+      "quotedOdds": 1.165
+    },
+    {
+      "fixture": "Bangkok United v Pattani FC",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T12:00:00",
+      "favoriteTeam": "Bangkok United",
+      "fairProbability": 0.752,
+      "quotedOdds": 1.197
+    },
+    {
+      "fixture": "Sutjeska Niksic v Arsenal Tivat",
+      "competition": "Montenegro — Prva Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T12:00:00",
+      "favoriteTeam": "Sutjeska Niksic",
+      "fairProbability": 0.743,
+      "quotedOdds": 1.212
+    },
+    {
+      "fixture": "Bayer Leverkusen v Borussia M'gladbach",
+      "competition": "Germany — Bundesliga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:30:00",
+      "favoriteTeam": "Bayer Leverkusen",
+      "fairProbability": 0.739,
+      "quotedOdds": 1.294
+    },
+    {
+      "fixture": "Al-Muharraq v A'Ali CSC",
+      "competition": "Bahrain — Premier League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Al-Muharraq",
+      "fairProbability": 0.736,
+      "quotedOdds": 1.222
+    },
+    {
+      "fixture": "The New Saints v Pen-y-Bont FC",
+      "competition": "Wales — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T17:15:00",
+      "favoriteTeam": "The New Saints",
+      "fairProbability": 0.712,
+      "quotedOdds": 1.268
+    },
+    {
+      "fixture": "FC Blau-Weiss Linz v Schwarz-Weiss Bregenz",
+      "competition": "Austria — Second League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T16:30:00",
+      "favoriteTeam": "FC Blau-Weiss Linz",
+      "fairProbability": 0.699,
+      "quotedOdds": 1.312
+    },
+    {
+      "fixture": "Polissya Zhytomyr v Epitsentr Kamianets-Podilskyi",
+      "competition": "Ukraine — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Polissya Zhytomyr",
+      "fairProbability": 0.694,
+      "quotedOdds": 1.332
+    },
+    {
+      "fixture": "Crvena zvezda Belgrade v Zeleznicar Pancevo",
+      "competition": "Serbia — SuperLiga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Crvena zvezda Belgrade",
+      "fairProbability": 0.693,
+      "quotedOdds": 1.327
+    },
+    {
+      "fixture": "Bournemouth v Hull City",
+      "competition": "England — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T15:00:00",
+      "favoriteTeam": "Bournemouth",
+      "fairProbability": 0.689,
+      "quotedOdds": 1.388
+    },
+    {
+      "fixture": "Chonburi v Rasisalai United",
+      "competition": "Thailand — Thai League 1",
+      "federation": "AFC",
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Chonburi",
+      "fairProbability": 0.679,
+      "quotedOdds": 1.32
+    },
+    {
+      "fixture": "FC Sochi v Leningradets Leningrad Oblast",
+      "competition": "Russia — First League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "FC Sochi",
+      "fairProbability": 0.672,
       "quotedOdds": 1.375
     },
     {
-      "fixture": "Neom SC v Al-Kholood Club",
-      "competition": "Saudi Arabia — Professional League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:40:00",
-      "favoriteTeam": "Neom SC",
-      "fairProbability": 0.558,
-      "quotedOdds": 1.664
-    },
-    {
-      "fixture": "Al-Khaleej Saihat v Al-Ittihad Jeddah",
-      "competition": "Saudi Arabia — Professional League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:55:00",
-      "favoriteTeam": "Al-Ittihad Jeddah",
-      "fairProbability": 0.549,
-      "quotedOdds": 1.69
-    },
-    {
-      "fixture": "Odisha FC v Bengaluru FC",
-      "competition": "India — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T11:30:00",
-      "favoriteTeam": "Bengaluru FC",
-      "fairProbability": 0.531,
-      "quotedOdds": 1.712
-    },
-    {
-      "fixture": "Dila Gori v Spaeri",
-      "competition": "Georgia — Premier Liga",
+      "fixture": "Karpaty Lviv v Obolon Kiev",
+      "competition": "Ukraine — Premier League",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T09:30:00",
-      "favoriteTeam": "Dila Gori",
-      "fairProbability": 0.485,
-      "quotedOdds": 1.855
+      "commenceTime": "2026-12-05T11:00:00",
+      "favoriteTeam": "Karpaty Lviv",
+      "fairProbability": 0.67,
+      "quotedOdds": 1.366
     },
     {
-      "fixture": "Rayong FC v Sukhothai FC",
-      "competition": "Thailand — Thai League 1",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Rayong FC",
-      "fairProbability": 0.483,
-      "quotedOdds": 1.852
-    },
-    {
-      "fixture": "Cong An Ho Chi Minh City v Nam Dinh FC",
-      "competition": "Vietnam — V.League 1",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T11:00:00",
-      "favoriteTeam": "Nam Dinh FC",
-      "fairProbability": 0.457,
-      "quotedOdds": 1.957
-    },
-    {
-      "fixture": "Metalist Kharkov v Kulykiv-Bilka",
-      "competition": "Ukraine — First League",
+      "fixture": "Pari Nizhny Novgorod v KAMAZ Chelny",
+      "competition": "Russia — First League",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T10:00:00",
-      "favoriteTeam": "Metalist Kharkov",
-      "fairProbability": 0.404,
-      "quotedOdds": 2.227
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Pari Nizhny Novgorod",
+      "fairProbability": 0.665,
+      "quotedOdds": 1.39
     },
     {
-      "fixture": "Persepolis Tehran v Sepahan Isfahan",
-      "competition": "Iran — Pro League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-04T12:45:00",
-      "favoriteTeam": "Persepolis Tehran",
-      "fairProbability": 0.39,
-      "quotedOdds": 2.27
-    },
-    {
-      "fixture": "Slavia Sofia v Botev Vratsa",
-      "competition": "Bulgaria — First PFL",
+      "fixture": "Modena v Arezzo",
+      "competition": "Italy — Serie B",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T10:30:00",
-      "favoriteTeam": "Slavia Sofia",
-      "fairProbability": 0.384,
-      "quotedOdds": 2.394
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Modena",
+      "fairProbability": 0.665,
+      "quotedOdds": 1.398
     },
     {
-      "fixture": "Mladost Donja Gorica v Bokelj Kotor",
-      "competition": "Montenegro — Prva Liga",
+      "fixture": "Monza v Como",
+      "competition": "Italy — Serie A",
       "federation": "UEFA",
-      "commenceTime": "2026-12-04T12:00:00",
-      "favoriteTeam": "Mladost Donja Gorica",
-      "fairProbability": 0.38,
-      "quotedOdds": 2.367
+      "commenceTime": "2026-12-05T14:00:00",
+      "favoriteTeam": "Como",
+      "fairProbability": 0.664,
+      "quotedOdds": 1.438
     },
     {
-      "fixture": "Nassaji Mazandaran v Chadormalou Ardakan",
-      "competition": "Iran — Pro League",
+      "fixture": "Santa Clara v Porto",
+      "competition": "Portugal — Primeira Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-05T18:00:00",
+      "favoriteTeam": "Porto",
+      "fairProbability": 0.664,
+      "quotedOdds": 1.428
+    },
+    {
+      "fixture": "Al Arabi SC Kuwait v Al Sahel SC Abu Halifa",
+      "competition": "Kuwait — Premier League",
       "federation": "AFC",
-      "commenceTime": "2026-12-04T12:30:00",
-      "favoriteTeam": "Nassaji Mazandaran",
-      "fairProbability": 0.337,
-      "quotedOdds": 2.653
+      "commenceTime": "2026-12-05T16:35:00",
+      "favoriteTeam": "Al Arabi SC Kuwait",
+      "fairProbability": 0.662,
+      "quotedOdds": 1.355
     }
   ],
   "straightWin_excluded": []
