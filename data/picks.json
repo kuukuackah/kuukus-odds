@@ -1,559 +1,315 @@
 {
-  "generatedAt": "2026-12-05T07:33:28.545Z",
+  "generatedAt": "2026-12-06T07:20:17.431Z",
   "apiCallsUsed": 29,
-  "apiQuotaUsed": 115,
-  "apiQuotaRemaining": 385,
+  "apiQuotaUsed": 143,
+  "apiQuotaRemaining": 357,
   "fh05ApiCallsUsed": 20,
-  "fh05ApiQuotaUsed": 76,
-  "fh05ApiQuotaRemaining": 424,
+  "fh05ApiQuotaUsed": 95,
+  "fh05ApiQuotaRemaining": 405,
   "over1_5": [
     {
-      "fixture": "Frosinone v Inter Milan",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T17:00:00Z",
-      "fairProbability": 0.892,
-      "bookCount": 8,
+      "fixture": "Elversberg v VfB Stuttgart",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-06T16:30:00Z",
+      "fairProbability": 0.864,
+      "bookCount": 7,
       "books": [
-        "LeoVegas",
-        "LiveScore Bet",
-        "Virgin Bet",
         "Paddy Power",
+        "LeoVegas",
         "Sky Bet",
+        "Betway",
         "Betfair",
-        "Ladbrokes",
-        "Coral"
+        "Coral",
+        "Ladbrokes"
       ]
     },
     {
-      "fixture": "Bayer Leverkusen v Borussia Monchengladbach",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "fairProbability": 0.878,
-      "bookCount": 9,
+      "fixture": "VfL Wolfsburg v 1. FC Magdeburg",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-06T12:30:00Z",
+      "fairProbability": 0.838,
+      "bookCount": 5,
       "books": [
         "LeoVegas",
-        "Betway",
-        "Ladbrokes",
         "Coral",
-        "Paddy Power",
-        "Sky Bet",
-        "LiveScore Bet",
-        "Virgin Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Augsburg v 1. FC Köln",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "fairProbability": 0.851,
-      "bookCount": 9,
-      "books": [
-        "LeoVegas",
-        "Betway",
         "Ladbrokes",
-        "Coral",
-        "Paddy Power",
-        "Sky Bet",
         "Virgin Bet",
-        "LiveScore Bet",
-        "Betfair"
+        "LiveScore Bet"
       ]
     },
     {
       "fixture": "Charlotte FC v FC Cincinnati",
       "sport": "soccer_usa_mls",
       "commenceTime": "2026-12-06T17:00:00Z",
-      "fairProbability": 0.844,
-      "bookCount": 4,
-      "books": [
-        "LiveScore Bet",
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "Middlesbrough v Derby County",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.838,
+      "fairProbability": 0.837,
       "bookCount": 5,
       "books": [
-        "Virgin Bet",
-        "LiveScore Bet",
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "Monza v Como",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T14:00:00Z",
-      "fairProbability": 0.828,
-      "bookCount": 7,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Ladbrokes",
-        "Coral"
-      ]
-    },
-    {
-      "fixture": "Chelsea v Liverpool",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.822,
-      "bookCount": 7,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Betway",
-        "Coral",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T13:00:00Z",
-      "fairProbability": 0.821,
-      "bookCount": 8,
-      "books": [
-        "LeoVegas",
-        "Paddy Power",
-        "Sky Bet",
-        "Betway",
-        "Virgin Bet",
-        "LiveScore Bet",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "AS Monaco v Angers",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "fairProbability": 0.814,
-      "bookCount": 7,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Ladbrokes",
-        "Coral"
-      ]
-    },
-    {
-      "fixture": "Aston Villa v Crystal Palace",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "fairProbability": 0.802,
-      "bookCount": 7,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Betway",
-        "Coral",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Bournemouth v Hull City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "fairProbability": 0.794,
-      "bookCount": 9,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Betway",
-        "Coral",
-        "Virgin Bet",
-        "LiveScore Bet",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "1. FC Nürnberg v VfL Bochum",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "fairProbability": 0.789,
-      "bookCount": 5,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Coral",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "Rayo Vallecano v Levante",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T15:15:00Z",
-      "fairProbability": 0.783,
-      "bookCount": 9,
-      "books": [
-        "LeoVegas",
-        "Paddy Power",
-        "Sky Bet",
-        "Betway",
         "LiveScore Bet",
         "Virgin Bet",
-        "Betfair",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "USL Dunkerque v Red Star",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-05T13:00:00Z",
-      "fairProbability": 0.779,
-      "bookCount": 4,
-      "books": [
-        "Ladbrokes",
-        "Coral",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "1. FC Kaiserslautern v Greuther Fürth",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "fairProbability": 0.778,
-      "bookCount": 5,
-      "books": [
-        "LeoVegas",
-        "Ladbrokes",
-        "Coral",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
-      "fixture": "New England Revolution v Columbus Crew SC",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-06T00:30:00Z",
-      "fairProbability": 0.778,
-      "bookCount": 3,
-      "books": [
         "LeoVegas",
         "Coral",
         "Ladbrokes"
       ]
-    },
-    {
-      "fixture": "Bolton Wanderers v Blackburn Rovers",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.769,
-      "bookCount": 3,
-      "books": [
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "Lille v Auxerre",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T16:15:00Z",
-      "fairProbability": 0.766,
-      "bookCount": 7,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "Paddy Power",
-        "Sky Bet",
-        "Betfair",
-        "Ladbrokes",
-        "Coral"
-      ]
-    },
-    {
-      "fixture": "Bristol City v Swansea City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.757,
-      "bookCount": 3,
-      "books": [
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes"
-      ]
-    },
-    {
-      "fixture": "Saint Etienne v Nancy",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "fairProbability": 0.734,
-      "bookCount": 4,
-      "books": [
-        "LiveScore Bet",
-        "Ladbrokes",
-        "Virgin Bet",
-        "Coral"
-      ]
-    }
-  ],
-  "over1_5_excluded": [
-    {
-      "fixture": "RB Leipzig v FSV Mainz 05",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Karlsruher SC v Holstein Kiel",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Villarreal v Real Sociedad",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "RC Lens v Le Havre",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Rodez AF v Stade de Reims",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-07T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Napoli v Lecce",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "FC Dallas v St. Louis City SC",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-06T20:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Manchester United v Coventry City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Watford v Millwall",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Union Berlin v Hamburger SV",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Hannover 96 v Hertha Berlin",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T19:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Barcelona v Celta Vigo",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Paris FC v Le Mans FC",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nantes v Annecy FC",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-11T19:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Genoa v Torino",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T11:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Vancouver Whitecaps FC v San Jose Earthquakes",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-06T23:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Leeds United v Ipswich Town",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Charlton Athletic v Birmingham City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "SC Freiburg v TSG Hoffenheim",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "FC St. Pauli v 1. FC Heidenheim",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-06T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "CA Osasuna v Elche CF",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Strasbourg v Lorient",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Boulogne v Rodez AF",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-11T19:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
     },
     {
       "fixture": "Lazio v Atalanta BC",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nottingham Forest v Brighton and Hove Albion",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Cardiff City v Lincoln City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Eintracht Frankfurt v Werder Bremen",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "VfL Wolfsburg v 1. FC Magdeburg",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-06T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "fairProbability": 0.831,
+      "bookCount": 9,
+      "books": [
+        "Betway",
+        "LeoVegas",
+        "Paddy Power",
+        "Sky Bet",
+        "Ladbrokes",
+        "Coral",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Betfair"
+      ]
     },
     {
       "fixture": "Athletic Bilbao v Real Madrid",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-06T15:15:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "fairProbability": 0.83,
+      "bookCount": 7,
+      "books": [
+        "Ladbrokes",
+        "Coral",
+        "LeoVegas",
+        "Paddy Power",
+        "Sky Bet",
+        "Betway",
+        "Betfair"
+      ]
     },
     {
-      "fixture": "Troyes v Lyon",
+      "fixture": "FC St. Pauli v 1. FC Heidenheim",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-06T12:30:00Z",
+      "fairProbability": 0.814,
+      "bookCount": 5,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Coral",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Rennes v Brest",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nancy v Clermont",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-11T19:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Juventus v Udinese",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T17:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Brentford v Manchester City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Norwich City v Wrexham AFC",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "commenceTime": "2026-12-06T16:15:00Z",
+      "fairProbability": 0.81,
+      "bookCount": 7,
+      "books": [
+        "Betway",
+        "LeoVegas",
+        "Coral",
+        "Ladbrokes",
+        "Paddy Power",
+        "Sky Bet",
+        "Betfair"
+      ]
     },
     {
       "fixture": "FC Schalke 04 v Borussia Dortmund",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-06T14:30:00Z",
+      "fairProbability": 0.802,
+      "bookCount": 7,
+      "books": [
+        "Paddy Power",
+        "LeoVegas",
+        "Sky Bet",
+        "Betway",
+        "Betfair",
+        "Ladbrokes",
+        "Coral"
+      ]
+    },
+    {
+      "fixture": "Swansea City v Bolton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
+      "fairProbability": 0.789,
+      "bookCount": 1,
+      "books": [
+        "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "Rodez AF v Stade de Reims",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-07T19:45:00Z",
+      "fairProbability": 0.784,
+      "bookCount": 4,
+      "books": [
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Ladbrokes",
+        "Coral"
+      ]
+    },
+    {
+      "fixture": "Burnley v Preston North End",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-06T12:00:00Z",
+      "fairProbability": 0.78,
+      "bookCount": 5,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Coral",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Blackburn Rovers v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
+      "fairProbability": 0.775,
+      "bookCount": 2,
+      "books": [
+        "LiveScore Bet",
+        "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "FC Dallas v St. Louis City SC",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-06T20:30:00Z",
+      "fairProbability": 0.769,
+      "bookCount": 5,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Coral",
+        "Virgin Bet",
+        "LiveScore Bet"
+      ]
+    },
+    {
+      "fixture": "Troyes v Lyon",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.743,
+      "bookCount": 8,
+      "books": [
+        "LeoVegas",
+        "Coral",
+        "Ladbrokes",
+        "Betway",
+        "Paddy Power",
+        "Sky Bet",
+        "Betfair",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Newcastle United v Sunderland",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.742,
+      "bookCount": 7,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Betway",
+        "Coral",
+        "Paddy Power",
+        "Sky Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Tottenham Hotspur v Arsenal",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T16:30:00Z",
+      "fairProbability": 0.742,
+      "bookCount": 8,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Betway",
+        "Coral",
+        "Paddy Power",
+        "LiveScore Bet",
+        "Sky Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Everton v Fulham",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.719,
+      "bookCount": 9,
+      "books": [
+        "LeoVegas",
+        "Ladbrokes",
+        "Betway",
+        "Coral",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Paddy Power",
+        "Sky Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "CA Osasuna v Elche CF",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-06T13:00:00Z",
+      "fairProbability": 0.706,
+      "bookCount": 9,
+      "books": [
+        "Ladbrokes",
+        "Coral",
+        "LeoVegas",
+        "Paddy Power",
+        "Sky Bet",
+        "Betway",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Genoa v Torino",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-06T11:30:00Z",
+      "fairProbability": 0.674,
+      "bookCount": 9,
+      "books": [
+        "Ladbrokes",
+        "Coral",
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Sky Bet",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Betfair"
+      ]
+    }
+  ],
+  "over1_5_excluded": [
+    {
+      "fixture": "Nantes v Annecy FC",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-11T19:00:00Z",
+      "excluded": true,
+      "reason": "no 1.5 line available"
+    },
+    {
+      "fixture": "Hamburger SV v FC Schalke 04",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-11T19:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -572,44 +328,51 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rennes v Brest",
+      "fixture": "Marseille v Nice",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T16:15:00Z",
+      "commenceTime": "2026-12-06T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Guingamp v Dijon",
+      "fixture": "Boulogne v Rodez AF",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "AC Milan v Parma",
+      "fixture": "Juventus v Udinese",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T19:45:00Z",
+      "commenceTime": "2026-12-06T17:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Everton v Fulham",
+      "fixture": "Vancouver Whitecaps FC v San Jose Earthquakes",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-06T23:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Fulham v Brentford",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
+      "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Portsmouth v West Bromwich Albion",
+      "fixture": "West Bromwich Albion v Cardiff City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Elversberg v VfB Stuttgart",
+      "fixture": "1. FC Köln v RB Leipzig",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-06T16:30:00Z",
+      "commenceTime": "2026-12-12T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -628,44 +391,44 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Marseille v Nice",
+      "fixture": "Auxerre v Toulouse",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T19:45:00Z",
+      "commenceTime": "2026-12-11T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Stade Lavallois v USL Dunkerque",
+      "fixture": "Nancy v Clermont",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Venezia v Sassuolo",
+      "fixture": "AC Milan v Parma",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-07T17:30:00Z",
+      "commenceTime": "2026-12-06T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Sunderland",
+      "fixture": "Ipswich Town v Newcastle United",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
+      "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Stoke City v Queens Park Rangers",
+      "fixture": "Wrexham AFC v Charlton Athletic",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Hamburger SV v FC Schalke 04",
+      "fixture": "Borussia Dortmund v Augsburg",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-11T19:30:00Z",
+      "commenceTime": "2026-12-12T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -684,55 +447,6 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Auxerre v Toulouse",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-11T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Red Star v Grenoble",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-12T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Fiorentina v Cagliari",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-07T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Tottenham Hotspur v Arsenal",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T16:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Wolverhampton Wanderers v Southampton",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "1. FC Köln v RB Leipzig",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Elche CF v Sevilla",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-11T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Paris Saint Germain v Paris FC",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T16:15:00Z",
@@ -740,63 +454,28 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Udinese v Frosinone",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-11T19:45:00Z",
+      "fixture": "Guingamp v Dijon",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Fulham v Brentford",
+      "fixture": "Venezia v Sassuolo",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-07T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Liverpool v Leeds United",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Burnley v Preston North End",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-06T12:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Borussia Dortmund v Augsburg",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Levante v Alavés",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Angers v Strasbourg",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Cagliari v Venezia",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Ipswich Town v Newcastle United",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Blackburn Rovers v Norwich City",
+      "fixture": "Millwall v Sheffield United",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
@@ -810,35 +489,49 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Rayo Vallecano",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T15:15:00Z",
+      "fixture": "Eintracht Braunschweig v Karlsruher SC",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brest v Troyes",
+      "fixture": "Elche CF v Sevilla",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-11T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Angers v Strasbourg",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lecce v Sassuolo",
+      "fixture": "Stade Lavallois v USL Dunkerque",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-11T19:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Fiorentina v Cagliari",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T17:00:00Z",
+      "commenceTime": "2026-12-07T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Liverpool v Leeds United",
+      "fixture": "Manchester City v Chelsea",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T15:00:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Swansea City v Bolton Wanderers",
+      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
@@ -852,65 +545,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Málaga v Barcelona",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T17:30:00Z",
+      "fixture": "Holstein Kiel v Hannover 96",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Le Havre v Le Mans FC",
+      "fixture": "Levante v Alavés",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Brest v Troyes",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Como v Bologna",
+      "fixture": "Red Star v Grenoble",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Udinese v Frosinone",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Manchester City v Chelsea",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "West Bromwich Albion v Cardiff City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Borussia Monchengladbach v Eintracht Frankfurt",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Real Betis v Real Racing Club de Santander",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nice v RC Lens",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Lazio v AS Roma",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T11:30:00Z",
+      "commenceTime": "2026-12-11T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -922,37 +587,51 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Wrexham AFC v Charlton Athletic",
+      "fixture": "Birmingham City v Watford",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "FSV Mainz 05 v SC Freiburg",
+      "fixture": "Borussia Monchengladbach v Eintracht Frankfurt",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T14:30:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Valencia",
+      "fixture": "Hertha Berlin v SV Darmstadt 98",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Villarreal v Rayo Vallecano",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T13:00:00Z",
+      "commenceTime": "2026-12-12T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lorient v Lille",
+      "fixture": "Le Havre v Le Mans FC",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T14:00:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Inter Milan v Torino",
+      "fixture": "Pau FC v Saint Etienne",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Cagliari v Venezia",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T14:00:00Z",
+      "commenceTime": "2026-12-12T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -964,37 +643,44 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Millwall v Sheffield United",
+      "fixture": "West Ham United v Middlesbrough",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "TSG Hoffenheim v Bayern Munich",
+      "fixture": "FSV Mainz 05 v SC Freiburg",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T16:30:00Z",
+      "commenceTime": "2026-12-13T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Deportivo La Coruña v Athletic Bilbao",
+      "fixture": "Dynamo Dresden v FC Energie Cottbus",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T19:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Málaga v Barcelona",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T15:15:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rennes v AS Monaco",
+      "fixture": "Nice v RC Lens",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T16:15:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Parma v Fiorentina",
+      "fixture": "Lecce v Sassuolo",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T17:00:00Z",
+      "commenceTime": "2026-12-12T17:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1006,37 +692,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
+      "fixture": "Derby County v Bristol City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Werder Bremen v Bayer Leverkusen",
+      "fixture": "TSG Hoffenheim v Bayern Munich",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T18:30:00Z",
+      "commenceTime": "2026-12-13T16:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Sociedad v Getafe",
+      "fixture": "Real Betis v Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T17:30:00Z",
+      "commenceTime": "2026-12-12T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lyon v Marseille",
+      "fixture": "Lorient v Lille",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T19:45:00Z",
+      "commenceTime": "2026-12-13T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Napoli v AC Milan",
+      "fixture": "Como v Bologna",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T19:45:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1048,23 +734,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Birmingham City v Watford",
+      "fixture": "Lincoln City v Stoke City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T20:00:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Madrid v CA Osasuna",
+      "fixture": "Werder Bremen v Bayer Leverkusen",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-13T18:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Atlético Madrid v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T20:00:00Z",
+      "commenceTime": "2026-12-13T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atalanta BC v Genoa",
+      "fixture": "Rennes v AS Monaco",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2026-12-13T16:15:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lazio v AS Roma",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T17:30:00Z",
+      "commenceTime": "2026-12-13T11:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1076,23 +776,30 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "West Ham United v Middlesbrough",
+      "fixture": "Preston North End v Portsmouth",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T20:00:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Espanyol v Celta Vigo",
+      "fixture": "Deportivo La Coruña v Athletic Bilbao",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-14T20:00:00Z",
+      "commenceTime": "2026-12-13T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Juventus v Monza",
+      "fixture": "Lyon v Marseille",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2026-12-13T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Inter Milan v Torino",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T19:45:00Z",
+      "commenceTime": "2026-12-13T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1104,30 +811,30 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Derby County v Bristol City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Lincoln City v Stoke City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Preston North End v Portsmouth",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Southampton v Burnley",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-09T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Real Sociedad v Getafe",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-13T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Parma v Fiorentina",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-13T17:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Brentford v Newcastle United",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T12:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1137,63 +844,167 @@
       "commenceTime": "2026-12-11T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Real Madrid v CA Osasuna",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-13T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Napoli v AC Milan",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-13T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Bournemouth v Coventry City",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Preston North End v Middlesbrough",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Espanyol v Celta Vigo",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-14T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Atalanta BC v Genoa",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Leeds United v Fulham",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Queens Park Rangers v Watford",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Juventus v Monza",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Manchester City v Hull City",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Stoke City v West Bromwich Albion",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Portsmouth v Birmingham City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Blackburn Rovers v Derby County",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Ham United v Bristol City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Sheffield United v Burnley",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Cardiff City v Southampton",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Charlton Athletic v Swansea City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Wolverhampton Wanderers v Millwall",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lincoln City v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-13T14:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
     }
   ],
   "firstHalfOver0_5": [
     {
-      "fixture": "Frosinone v Inter Milan",
+      "fixture": "Elversberg v VfB Stuttgart",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-06T16:30:00Z",
+      "fairProbability": 0.789,
+      "bookCount": 6,
+      "books": [
+        "Paddy Power",
+        "LeoVegas",
+        "Betway",
+        "Betfair",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Lazio v Atalanta BC",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T17:00:00Z",
-      "fairProbability": 0.814,
-      "bookCount": 6,
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.763,
+      "bookCount": 4,
       "books": [
         "Betway",
         "LeoVegas",
-        "LiveScore Bet",
-        "Virgin Bet",
         "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Bayer Leverkusen v Borussia Monchengladbach",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "fairProbability": 0.805,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "Paddy Power",
-        "LiveScore Bet",
-        "Virgin Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Middlesbrough v Derby County",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.777,
-      "bookCount": 3,
-      "books": [
-        "Virgin Bet",
-        "LiveScore Bet",
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "Augsburg v 1. FC Köln",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "fairProbability": 0.77,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "Paddy Power",
-        "Virgin Bet",
-        "LiveScore Bet",
         "Betfair"
       ]
     },
@@ -1210,152 +1021,35 @@
       ]
     },
     {
-      "fixture": "Monza v Como",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T14:00:00Z",
-      "fairProbability": 0.756,
-      "bookCount": 4,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "AS Monaco v Angers",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "fairProbability": 0.756,
-      "bookCount": 4,
-      "books": [
-        "Betway",
-        "LeoVegas",
-        "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Chelsea v Liverpool",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.749,
+      "fixture": "Athletic Bilbao v Real Madrid",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-06T15:15:00Z",
+      "fairProbability": 0.755,
       "bookCount": 6,
       "books": [
         "LeoVegas",
+        "Paddy Power",
         "Betway",
+        "Virgin Bet",
         "LiveScore Bet",
-        "Virgin Bet",
-        "Paddy Power",
         "Betfair"
       ]
     },
     {
-      "fixture": "Aston Villa v Crystal Palace",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "fairProbability": 0.742,
-      "bookCount": 4,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "Real Racing Club de Santander v Deportivo La Coruña",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T13:00:00Z",
-      "fairProbability": 0.741,
-      "bookCount": 5,
-      "books": [
-        "LeoVegas",
-        "Paddy Power",
-        "Betway",
-        "Virgin Bet",
-        "LiveScore Bet"
-      ]
-    },
-    {
-      "fixture": "1. FC Nürnberg v VfL Bochum",
+      "fixture": "VfL Wolfsburg v 1. FC Magdeburg",
       "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "fairProbability": 0.725,
+      "commenceTime": "2026-12-06T12:30:00Z",
+      "fairProbability": 0.751,
       "bookCount": 1,
       "books": [
         "LeoVegas"
       ]
     },
     {
-      "fixture": "Bournemouth v Hull City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "fairProbability": 0.724,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "Virgin Bet",
-        "LiveScore Bet",
-        "Paddy Power",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "New England Revolution v Columbus Crew SC",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-06T00:30:00Z",
-      "fairProbability": 0.717,
-      "bookCount": 3,
-      "books": [
-        "LeoVegas",
-        "Virgin Bet",
-        "LiveScore Bet"
-      ]
-    },
-    {
-      "fixture": "Rayo Vallecano v Levante",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T15:15:00Z",
-      "fairProbability": 0.716,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "Paddy Power",
-        "Betway",
-        "LiveScore Bet",
-        "Virgin Bet",
-        "Betfair"
-      ]
-    },
-    {
-      "fixture": "1. FC Kaiserslautern v Greuther Fürth",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "fairProbability": 0.709,
-      "bookCount": 1,
-      "books": [
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "Bolton Wanderers v Blackburn Rovers",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.705,
-      "bookCount": 3,
-      "books": [
-        "Virgin Bet",
-        "LiveScore Bet",
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "Lille v Auxerre",
+      "fixture": "Rennes v Brest",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T16:15:00Z",
-      "fairProbability": 0.705,
+      "commenceTime": "2026-12-06T16:15:00Z",
+      "fairProbability": 0.74,
       "bookCount": 6,
       "books": [
         "Betway",
@@ -1367,275 +1061,188 @@
       ]
     },
     {
-      "fixture": "Bristol City v Swansea City",
+      "fixture": "FC St. Pauli v 1. FC Heidenheim",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-06T12:30:00Z",
+      "fairProbability": 0.737,
+      "bookCount": 1,
+      "books": [
+        "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "FC Schalke 04 v Borussia Dortmund",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-06T14:30:00Z",
+      "fairProbability": 0.735,
+      "bookCount": 6,
+      "books": [
+        "Paddy Power",
+        "LeoVegas",
+        "Betway",
+        "Betfair",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Burnley v Preston North End",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "fairProbability": 0.689,
+      "commenceTime": "2026-12-06T12:00:00Z",
+      "fairProbability": 0.727,
+      "bookCount": 3,
+      "books": [
+        "LeoVegas",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Swansea City v Bolton Wanderers",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
+      "fairProbability": 0.722,
       "bookCount": 3,
       "books": [
         "Virgin Bet",
         "LiveScore Bet",
         "LeoVegas"
       ]
-    }
-  ],
-  "firstHalfOver0_5_excluded": [
-    {
-      "fixture": "USL Dunkerque v Red Star",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-05T13:00:00Z",
-      "excluded": true,
-      "reason": "no first-half 0.5 line available"
     },
     {
-      "fixture": "Saint Etienne v Nancy",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "no first-half 0.5 line available"
-    },
-    {
-      "fixture": "RB Leipzig v FSV Mainz 05",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Karlsruher SC v Holstein Kiel",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T12:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Villarreal v Real Sociedad",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "RC Lens v Le Havre",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Rodez AF v Stade de Reims",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-07T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Napoli v Lecce",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "fixture": "Blackburn Rovers v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-08T19:45:00Z",
+      "fairProbability": 0.708,
+      "bookCount": 3,
+      "books": [
+        "LiveScore Bet",
+        "LeoVegas",
+        "Virgin Bet"
+      ]
     },
     {
       "fixture": "FC Dallas v St. Louis City SC",
       "sport": "soccer_usa_mls",
       "commenceTime": "2026-12-06T20:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "fairProbability": 0.708,
+      "bookCount": 3,
+      "books": [
+        "LeoVegas",
+        "Virgin Bet",
+        "LiveScore Bet"
+      ]
     },
     {
-      "fixture": "Manchester United v Coventry City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Watford v Millwall",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Union Berlin v Hamburger SV",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Hannover 96 v Hertha Berlin",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-05T19:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Barcelona v Celta Vigo",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-05T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Paris FC v Le Mans FC",
+      "fixture": "Troyes v Lyon",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.694,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Betfair",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "Tottenham Hotspur v Arsenal",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T16:30:00Z",
+      "fairProbability": 0.688,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Newcastle United v Sunderland",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.687,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Everton v Fulham",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "fairProbability": 0.678,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Paddy Power",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "CA Osasuna v Elche CF",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-06T13:00:00Z",
+      "fairProbability": 0.658,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Paddy Power",
+        "Betway",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Genoa v Torino",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-06T11:30:00Z",
+      "fairProbability": 0.636,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Virgin Bet",
+        "LiveScore Bet",
+        "Betfair"
+      ]
+    }
+  ],
+  "firstHalfOver0_5_excluded": [
+    {
+      "fixture": "Rodez AF v Stade de Reims",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-07T19:45:00Z",
       "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "reason": "no first-half 0.5 line available"
     },
     {
       "fixture": "Nantes v Annecy FC",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
-      "reason": "lookup budget exhausted for this run"
+      "reason": "no first-half 0.5 line available"
     },
     {
-      "fixture": "Genoa v Torino",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T11:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Vancouver Whitecaps FC v San Jose Earthquakes",
-      "sport": "soccer_usa_mls",
-      "commenceTime": "2026-12-06T23:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Leeds United v Ipswich Town",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Charlton Athletic v Birmingham City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "SC Freiburg v TSG Hoffenheim",
+      "fixture": "Hamburger SV v FC Schalke 04",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "FC St. Pauli v 1. FC Heidenheim",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-06T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "CA Osasuna v Elche CF",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Strasbourg v Lorient",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-05T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Boulogne v Rodez AF",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-11T19:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Lazio v Atalanta BC",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nottingham Forest v Brighton and Hove Albion",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Cardiff City v Lincoln City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Eintracht Frankfurt v Werder Bremen",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-05T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "VfL Wolfsburg v 1. FC Magdeburg",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-06T12:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Athletic Bilbao v Real Madrid",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-06T15:15:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Troyes v Lyon",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nancy v Clermont",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-11T19:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Juventus v Udinese",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T17:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Brentford v Manchester City",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-05T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Norwich City v Wrexham AFC",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "FC Schalke 04 v Borussia Dortmund",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-06T14:30:00Z",
+      "commenceTime": "2026-12-11T19:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1654,44 +1261,51 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rennes v Brest",
+      "fixture": "Marseille v Nice",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T16:15:00Z",
+      "commenceTime": "2026-12-06T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Guingamp v Dijon",
+      "fixture": "Boulogne v Rodez AF",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "AC Milan v Parma",
+      "fixture": "Juventus v Udinese",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-06T19:45:00Z",
+      "commenceTime": "2026-12-06T17:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Everton v Fulham",
+      "fixture": "Vancouver Whitecaps FC v San Jose Earthquakes",
+      "sport": "soccer_usa_mls",
+      "commenceTime": "2026-12-06T23:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Fulham v Brentford",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
+      "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Portsmouth v West Bromwich Albion",
+      "fixture": "West Bromwich Albion v Cardiff City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Elversberg v VfB Stuttgart",
+      "fixture": "1. FC Köln v RB Leipzig",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-06T16:30:00Z",
+      "commenceTime": "2026-12-12T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1710,44 +1324,44 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Marseille v Nice",
+      "fixture": "Auxerre v Toulouse",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-06T19:45:00Z",
+      "commenceTime": "2026-12-11T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Stade Lavallois v USL Dunkerque",
+      "fixture": "Nancy v Clermont",
       "sport": "soccer_france_ligue_two",
       "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Venezia v Sassuolo",
+      "fixture": "AC Milan v Parma",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-07T17:30:00Z",
+      "commenceTime": "2026-12-06T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Newcastle United v Sunderland",
+      "fixture": "Ipswich Town v Newcastle United",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T14:00:00Z",
+      "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Stoke City v Queens Park Rangers",
+      "fixture": "Wrexham AFC v Charlton Athletic",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
+      "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Hamburger SV v FC Schalke 04",
+      "fixture": "Borussia Dortmund v Augsburg",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-11T19:30:00Z",
+      "commenceTime": "2026-12-12T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -1766,55 +1380,6 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Auxerre v Toulouse",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-11T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Red Star v Grenoble",
-      "sport": "soccer_france_ligue_two",
-      "commenceTime": "2026-12-12T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Fiorentina v Cagliari",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-07T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Tottenham Hotspur v Arsenal",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-06T16:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Wolverhampton Wanderers v Southampton",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-05T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "1. FC Köln v RB Leipzig",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Elche CF v Sevilla",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-11T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Paris Saint Germain v Paris FC",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T16:15:00Z",
@@ -1822,63 +1387,28 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Udinese v Frosinone",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-11T19:45:00Z",
+      "fixture": "Guingamp v Dijon",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-11T19:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Fulham v Brentford",
+      "fixture": "Venezia v Sassuolo",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-07T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Liverpool v Leeds United",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-12T15:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Burnley v Preston North End",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-06T12:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Borussia Dortmund v Augsburg",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T14:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Levante v Alavés",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T13:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Angers v Strasbourg",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Cagliari v Venezia",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T14:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Ipswich Town v Newcastle United",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T15:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Blackburn Rovers v Norwich City",
+      "fixture": "Millwall v Sheffield United",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
@@ -1892,35 +1422,49 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Villarreal v Rayo Vallecano",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T15:15:00Z",
+      "fixture": "Eintracht Braunschweig v Karlsruher SC",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Brest v Troyes",
+      "fixture": "Elche CF v Sevilla",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-11T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Angers v Strasbourg",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lecce v Sassuolo",
+      "fixture": "Stade Lavallois v USL Dunkerque",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-11T19:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Fiorentina v Cagliari",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T17:00:00Z",
+      "commenceTime": "2026-12-07T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Liverpool v Leeds United",
+      "fixture": "Manchester City v Chelsea",
       "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T15:00:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Swansea City v Bolton Wanderers",
+      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-08T19:45:00Z",
       "excluded": true,
@@ -1934,65 +1478,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Málaga v Barcelona",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T17:30:00Z",
+      "fixture": "Holstein Kiel v Hannover 96",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Le Havre v Le Mans FC",
+      "fixture": "Levante v Alavés",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Brest v Troyes",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Como v Bologna",
+      "fixture": "Red Star v Grenoble",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Udinese v Frosinone",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Manchester City v Chelsea",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-12T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "West Bromwich Albion v Cardiff City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Borussia Monchengladbach v Eintracht Frankfurt",
-      "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-12T17:30:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Real Betis v Real Racing Club de Santander",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-12T20:00:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Nice v RC Lens",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-12T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Lazio v AS Roma",
-      "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T11:30:00Z",
+      "commenceTime": "2026-12-11T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2004,37 +1520,51 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Wrexham AFC v Charlton Athletic",
+      "fixture": "Birmingham City v Watford",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "FSV Mainz 05 v SC Freiburg",
+      "fixture": "Borussia Monchengladbach v Eintracht Frankfurt",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T14:30:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atlético Madrid v Valencia",
+      "fixture": "Hertha Berlin v SV Darmstadt 98",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T12:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Villarreal v Rayo Vallecano",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T13:00:00Z",
+      "commenceTime": "2026-12-12T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lorient v Lille",
+      "fixture": "Le Havre v Le Mans FC",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T14:00:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Inter Milan v Torino",
+      "fixture": "Pau FC v Saint Etienne",
+      "sport": "soccer_france_ligue_two",
+      "commenceTime": "2026-12-12T13:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Cagliari v Venezia",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T14:00:00Z",
+      "commenceTime": "2026-12-12T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2046,37 +1576,44 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Millwall v Sheffield United",
+      "fixture": "West Ham United v Middlesbrough",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-08T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "TSG Hoffenheim v Bayern Munich",
+      "fixture": "FSV Mainz 05 v SC Freiburg",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T16:30:00Z",
+      "commenceTime": "2026-12-13T14:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Deportivo La Coruña v Athletic Bilbao",
+      "fixture": "Dynamo Dresden v FC Energie Cottbus",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-12T19:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Málaga v Barcelona",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T15:15:00Z",
+      "commenceTime": "2026-12-12T17:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Rennes v AS Monaco",
+      "fixture": "Nice v RC Lens",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T16:15:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Parma v Fiorentina",
+      "fixture": "Lecce v Sassuolo",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T17:00:00Z",
+      "commenceTime": "2026-12-12T17:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2088,37 +1625,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Queens Park Rangers v Wolverhampton Wanderers",
+      "fixture": "Derby County v Bristol City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T19:45:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Werder Bremen v Bayer Leverkusen",
+      "fixture": "TSG Hoffenheim v Bayern Munich",
       "sport": "soccer_germany_bundesliga",
-      "commenceTime": "2026-12-13T18:30:00Z",
+      "commenceTime": "2026-12-13T16:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Sociedad v Getafe",
+      "fixture": "Real Betis v Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T17:30:00Z",
+      "commenceTime": "2026-12-12T20:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Lyon v Marseille",
+      "fixture": "Lorient v Lille",
       "sport": "soccer_france_ligue_one",
-      "commenceTime": "2026-12-13T19:45:00Z",
+      "commenceTime": "2026-12-13T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Napoli v AC Milan",
+      "fixture": "Como v Bologna",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-13T19:45:00Z",
+      "commenceTime": "2026-12-12T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2130,23 +1667,37 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Birmingham City v Watford",
+      "fixture": "Lincoln City v Stoke City",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T20:00:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Real Madrid v CA Osasuna",
+      "fixture": "Werder Bremen v Bayer Leverkusen",
+      "sport": "soccer_germany_bundesliga",
+      "commenceTime": "2026-12-13T18:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Atlético Madrid v Valencia",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-13T20:00:00Z",
+      "commenceTime": "2026-12-13T13:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Atalanta BC v Genoa",
+      "fixture": "Rennes v AS Monaco",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2026-12-13T16:15:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lazio v AS Roma",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T17:30:00Z",
+      "commenceTime": "2026-12-13T11:30:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2158,23 +1709,30 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "West Ham United v Middlesbrough",
+      "fixture": "Preston North End v Portsmouth",
       "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-08T20:00:00Z",
+      "commenceTime": "2026-12-09T19:45:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Espanyol v Celta Vigo",
+      "fixture": "Deportivo La Coruña v Athletic Bilbao",
       "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-14T20:00:00Z",
+      "commenceTime": "2026-12-13T15:15:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Juventus v Monza",
+      "fixture": "Lyon v Marseille",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2026-12-13T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Inter Milan v Torino",
       "sport": "soccer_italy_serie_a",
-      "commenceTime": "2026-12-14T19:45:00Z",
+      "commenceTime": "2026-12-13T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     },
@@ -2186,27 +1744,6 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
-      "fixture": "Derby County v Bristol City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Lincoln City v Stoke City",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
-      "fixture": "Preston North End v Portsmouth",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-09T19:45:00Z",
-      "excluded": true,
-      "reason": "lookup budget exhausted for this run"
-    },
-    {
       "fixture": "Southampton v Burnley",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-09T20:00:00Z",
@@ -2214,9 +1751,163 @@
       "reason": "lookup budget exhausted for this run"
     },
     {
+      "fixture": "Real Sociedad v Getafe",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-13T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Parma v Fiorentina",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-13T17:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Brentford v Newcastle United",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
       "fixture": "Bolton Wanderers v Wrexham AFC",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-11T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Real Madrid v CA Osasuna",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-13T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Napoli v AC Milan",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-13T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Bournemouth v Coventry City",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Preston North End v Middlesbrough",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Espanyol v Celta Vigo",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-14T20:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Atalanta BC v Genoa",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T17:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Leeds United v Fulham",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Queens Park Rangers v Watford",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Juventus v Monza",
+      "sport": "soccer_italy_serie_a",
+      "commenceTime": "2026-12-14T19:45:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Manchester City v Hull City",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Stoke City v West Bromwich Albion",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T12:30:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Portsmouth v Birmingham City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Blackburn Rovers v Derby County",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "West Ham United v Bristol City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Sheffield United v Burnley",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Cardiff City v Southampton",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Charlton Athletic v Swansea City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Wolverhampton Wanderers v Millwall",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-12T15:00:00Z",
+      "excluded": true,
+      "reason": "lookup budget exhausted for this run"
+    },
+    {
+      "fixture": "Lincoln City v Norwich City",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-13T14:00:00Z",
       "excluded": true,
       "reason": "lookup budget exhausted for this run"
     }

@@ -1,9 +1,70 @@
 {
-  "generatedAt": "2026-12-05T07:33:34.239Z",
-  "gameDate": "20261205",
+  "generatedAt": "2026-12-06T07:20:24.741Z",
+  "gameDate": "20261206",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 1,
-  "quotaRemaining": 999,
+  "quotaUsed": 2,
+  "quotaRemaining": 998,
   "moneyline": [],
-  "moneyline_excluded": []
+  "moneyline_excluded": [
+    {
+      "fixture": "Buffalo Bills v New England Patriots",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Carolina Panthers v Minnesota Vikings",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Cincinnati Bengals v Cleveland Browns",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Detroit Lions v Atlanta Falcons",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Green Bay Packers v New Orleans Saints",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Houston Texans v Pittsburgh Steelers",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Jacksonville Jaguars v Chicago Bears",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Los Angeles Chargers v Tampa Bay Buccaneers",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Miami Dolphins v Denver Broncos",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Philadelphia Eagles v Arizona Cardinals",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "San Francisco 49ers v New York Giants",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Washington Commanders v Tennessee Titans",
+      "gameDate": "2026-12-06",
+      "reason": "no usable moneyline price"
+    }
+  ]
 }
