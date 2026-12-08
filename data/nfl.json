@@ -1,15 +1,9 @@
 {
-  "generatedAt": "2026-12-07T07:55:12.713Z",
-  "gameDate": "20261207",
+  "generatedAt": "2026-12-08T10:50:33.586Z",
+  "gameDate": "20261208",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 2,
-  "quotaRemaining": 998,
+  "quotaUsed": 3,
+  "quotaRemaining": 997,
   "moneyline": [],
-  "moneyline_excluded": [
-    {
-      "fixture": "Dallas Cowboys v Seattle Seahawks",
-      "gameDate": "2026-12-07",
-      "reason": "no usable moneyline price"
-    }
-  ]
+  "moneyline_excluded": []
 }
