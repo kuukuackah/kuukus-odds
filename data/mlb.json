@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T11:07:41.275Z",
-  "gameDate": "20261209",
+  "generatedAt": "2026-12-10T14:19:07.008Z",
+  "gameDate": "20261210",
   "source": "Tank01 MLB Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, Fanatics, Hard Rock, Rivers Casino, and others)",
-  "quotaUsed": 3,
-  "quotaRemaining": 997,
+  "quotaUsed": 4,
+  "quotaRemaining": 996,
   "moneyline": [],
   "moneyline_excluded": []
 }

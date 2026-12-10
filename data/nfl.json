@@ -1,9 +1,15 @@
 {
-  "generatedAt": "2026-12-09T11:07:40.642Z",
-  "gameDate": "20261209",
+  "generatedAt": "2026-12-10T14:19:06.298Z",
+  "gameDate": "20261210",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 3,
-  "quotaRemaining": 997,
+  "quotaUsed": 4,
+  "quotaRemaining": 996,
   "moneyline": [],
-  "moneyline_excluded": []
+  "moneyline_excluded": [
+    {
+      "fixture": "Minnesota Vikings v New England Patriots",
+      "gameDate": "2026-12-10",
+      "reason": "no usable moneyline price"
+    }
+  ]
 }
