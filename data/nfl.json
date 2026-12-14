@@ -1,74 +1,14 @@
 {
-  "generatedAt": "2026-12-13T13:14:36.078Z",
-  "gameDate": "20261213",
+  "generatedAt": "2026-12-14T13:55:01.480Z",
+  "gameDate": "20261214",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 6,
-  "quotaRemaining": 994,
+  "quotaUsed": 5,
+  "quotaRemaining": 995,
   "moneyline": [],
   "moneyline_excluded": [
     {
-      "fixture": "Atlanta Falcons v Cleveland Browns",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Buffalo Bills v Green Bay Packers",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Chicago Bears v Miami Dolphins",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Denver Broncos v New York Jets",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Houston Texans v Washington Commanders",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Indianapolis Colts v Philadelphia Eagles",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Kansas City Chiefs v Cincinnati Bengals",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Los Angeles Chargers v Las Vegas Raiders",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Los Angeles Rams v San Francisco 49ers",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "New Orleans Saints v Carolina Panthers",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "New York Giants v Seattle Seahawks",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Tampa Bay Buccaneers v Baltimore Ravens",
-      "gameDate": "2026-12-13",
-      "reason": "no usable moneyline price"
-    },
-    {
-      "fixture": "Tennessee Titans v Detroit Lions",
-      "gameDate": "2026-12-13",
+      "fixture": "Pittsburgh Steelers v Jacksonville Jaguars",
+      "gameDate": "2026-12-14",
       "reason": "no usable moneyline price"
     }
   ]
