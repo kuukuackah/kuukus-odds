@@ -1,15 +1,9 @@
 {
-  "generatedAt": "2026-12-14T13:55:01.480Z",
-  "gameDate": "20261214",
+  "generatedAt": "2026-12-15T19:27:46.836Z",
+  "gameDate": "20261215",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 5,
-  "quotaRemaining": 995,
+  "quotaUsed": 6,
+  "quotaRemaining": 994,
   "moneyline": [],
-  "moneyline_excluded": [
-    {
-      "fixture": "Pittsburgh Steelers v Jacksonville Jaguars",
-      "gameDate": "2026-12-14",
-      "reason": "no usable moneyline price"
-    }
-  ]
+  "moneyline_excluded": []
 }
