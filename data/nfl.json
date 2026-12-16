@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T19:27:46.836Z",
-  "gameDate": "20261215",
+  "generatedAt": "2026-12-16T11:41:39.233Z",
+  "gameDate": "20261216",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 6,
-  "quotaRemaining": 994,
+  "quotaUsed": 12,
+  "quotaRemaining": 988,
   "moneyline": [],
   "moneyline_excluded": []
 }

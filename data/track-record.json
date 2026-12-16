@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:27:25.505Z",
+  "updatedAt": "2026-12-16T11:41:26.948Z",
   "markets": {
     "over1_5": {
       "hits": 0,
@@ -164,7 +164,7 @@
     "winOrDraw|2026-09-12|ross county|hibernian"
   ],
   "history": [],
-  "apiFootballCallsUsed": 2,
+  "apiFootballCallsUsed": 3,
   "apiFootballQuotaUsed": 1,
   "apiFootballQuotaRemaining": 99
 }
