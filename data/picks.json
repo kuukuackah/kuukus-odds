@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T05:41:24.935Z",
+  "generatedAt": "2026-12-18T05:08:25.958Z",
   "apiCallsUsed": 29,
-  "apiQuotaUsed": 454,
-  "apiQuotaRemaining": 46,
+  "apiQuotaUsed": 482,
+  "apiQuotaRemaining": 18,
   "fh05ApiCallsUsed": 20,
-  "fh05ApiQuotaUsed": 311,
-  "fh05ApiQuotaRemaining": 189,
+  "fh05ApiQuotaUsed": 331,
+  "fh05ApiQuotaRemaining": 169,
   "over1_5": [
     {
       "fixture": "Bayern Munich v Werder Bremen",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-18T19:30:00Z",
-      "fairProbability": 0.89,
+      "fairProbability": 0.883,
       "bookCount": 7,
       "books": [
         "LeoVegas",
@@ -27,7 +27,7 @@
       "fixture": "Frosinone v Lazio",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.866,
+      "fairProbability": 0.873,
       "bookCount": 10,
       "books": [
         "Paddy Power",
@@ -46,8 +46,8 @@
       "fixture": "Augsburg v SC Paderborn",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-19T14:30:00Z",
-      "fairProbability": 0.865,
-      "bookCount": 9,
+      "fairProbability": 0.866,
+      "bookCount": 8,
       "books": [
         "Paddy Power",
         "LeoVegas",
@@ -56,15 +56,14 @@
         "Betfair",
         "Ladbrokes",
         "Coral",
-        "William Hill",
-        "Virgin Bet"
+        "William Hill"
       ]
     },
     {
       "fixture": "Lecce v Inter Milan",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-18T19:45:00Z",
-      "fairProbability": 0.85,
+      "fairProbability": 0.844,
       "bookCount": 8,
       "books": [
         "Paddy Power",
@@ -81,8 +80,8 @@
       "fixture": "Sevilla v Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-19T13:00:00Z",
-      "fairProbability": 0.831,
-      "bookCount": 7,
+      "fairProbability": 0.835,
+      "bookCount": 9,
       "books": [
         "Paddy Power",
         "LeoVegas",
@@ -90,22 +89,9 @@
         "Coral",
         "Sky Bet",
         "Betway",
-        "William Hill"
-      ]
-    },
-    {
-      "fixture": "FC Energie Cottbus v Holstein Kiel",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.82,
-      "bookCount": 6,
-      "books": [
-        "LeoVegas",
-        "LiveScore Bet",
+        "William Hill",
         "Virgin Bet",
-        "Ladbrokes",
-        "Coral",
-        "William Hill"
+        "LiveScore Bet"
       ]
     },
     {
@@ -128,11 +114,26 @@
       ]
     },
     {
+      "fixture": "FC Energie Cottbus v Holstein Kiel",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-18T17:30:00Z",
+      "fairProbability": 0.814,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "LiveScore Bet",
+        "Virgin Bet",
+        "Ladbrokes",
+        "Coral",
+        "William Hill"
+      ]
+    },
+    {
       "fixture": "FSV Mainz 05 v 1. FC Köln",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-19T14:30:00Z",
-      "fairProbability": 0.814,
-      "bookCount": 10,
+      "fairProbability": 0.81,
+      "bookCount": 8,
       "books": [
         "Paddy Power",
         "LeoVegas",
@@ -141,17 +142,15 @@
         "Betfair",
         "Ladbrokes",
         "Coral",
-        "William Hill",
-        "Virgin Bet",
-        "LiveScore Bet"
+        "William Hill"
       ]
     },
     {
       "fixture": "Brentford v Newcastle United",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-19T12:30:00Z",
-      "fairProbability": 0.802,
-      "bookCount": 8,
+      "fairProbability": 0.796,
+      "bookCount": 10,
       "books": [
         "Coral",
         "Betway",
@@ -160,6 +159,8 @@
         "Paddy Power",
         "Betfair",
         "Sky Bet",
+        "LiveScore Bet",
+        "Virgin Bet",
         "William Hill"
       ]
     },
@@ -167,7 +168,7 @@
       "fixture": "1. FC Nürnberg v VfL Osnabrück",
       "sport": "soccer_germany_bundesliga2",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.795,
+      "fairProbability": 0.794,
       "bookCount": 6,
       "books": [
         "LiveScore Bet",
@@ -175,21 +176,6 @@
         "LeoVegas",
         "Coral",
         "Ladbrokes",
-        "William Hill"
-      ]
-    },
-    {
-      "fixture": "VfL Wolfsburg v Arminia Bielefeld",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-19T12:00:00Z",
-      "fairProbability": 0.791,
-      "bookCount": 6,
-      "books": [
-        "Virgin Bet",
-        "LiveScore Bet",
-        "LeoVegas",
-        "Ladbrokes",
-        "Coral",
         "William Hill"
       ]
     },
@@ -197,7 +183,7 @@
       "fixture": "Vancouver Whitecaps FC v New England Revolution",
       "sport": "soccer_usa_mls",
       "commenceTime": "2026-12-19T02:00:00Z",
-      "fairProbability": 0.789,
+      "fairProbability": 0.792,
       "bookCount": 5,
       "books": [
         "Ladbrokes",
@@ -205,6 +191,21 @@
         "LeoVegas",
         "LiveScore Bet",
         "Virgin Bet"
+      ]
+    },
+    {
+      "fixture": "VfL Wolfsburg v Arminia Bielefeld",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-19T12:00:00Z",
+      "fairProbability": 0.787,
+      "bookCount": 6,
+      "books": [
+        "Virgin Bet",
+        "LiveScore Bet",
+        "LeoVegas",
+        "Ladbrokes",
+        "Coral",
+        "William Hill"
       ]
     },
     {
@@ -225,7 +226,7 @@
       "fixture": "CA Osasuna v Villarreal",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-19T17:30:00Z",
-      "fairProbability": 0.775,
+      "fairProbability": 0.774,
       "bookCount": 10,
       "books": [
         "Paddy Power",
@@ -241,6 +242,21 @@
       ]
     },
     {
+      "fixture": "Birmingham City v West Ham United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-19T12:30:00Z",
+      "fairProbability": 0.771,
+      "bookCount": 6,
+      "books": [
+        "LiveScore Bet",
+        "Virgin Bet",
+        "LeoVegas",
+        "Coral",
+        "Ladbrokes",
+        "William Hill"
+      ]
+    },
+    {
       "fixture": "Brest v Marseille",
       "sport": "soccer_france_ligue_one",
       "commenceTime": "2027-01-02T16:00:00Z",
@@ -253,25 +269,14 @@
       ]
     },
     {
-      "fixture": "Birmingham City v West Ham United",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-19T12:30:00Z",
-      "fairProbability": 0.766,
-      "bookCount": 4,
-      "books": [
-        "LeoVegas",
-        "Coral",
-        "Ladbrokes",
-        "William Hill"
-      ]
-    },
-    {
       "fixture": "Watford v Bolton Wanderers",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-19T12:30:00Z",
-      "fairProbability": 0.762,
-      "bookCount": 4,
+      "fairProbability": 0.765,
+      "bookCount": 6,
       "books": [
+        "Virgin Bet",
+        "LiveScore Bet",
         "LeoVegas",
         "Coral",
         "Ladbrokes",
@@ -282,8 +287,8 @@
       "fixture": "Leeds United v Fulham",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-19T15:00:00Z",
-      "fairProbability": 0.721,
-      "bookCount": 9,
+      "fairProbability": 0.72,
+      "bookCount": 8,
       "books": [
         "Coral",
         "LeoVegas",
@@ -292,21 +297,6 @@
         "Paddy Power",
         "Sky Bet",
         "Betfair",
-        "Virgin Bet",
-        "William Hill"
-      ]
-    },
-    {
-      "fixture": "West Bromwich Albion v Sheffield United",
-      "sport": "soccer_efl_champ",
-      "commenceTime": "2026-12-18T20:00:00Z",
-      "fairProbability": 0.711,
-      "bookCount": 5,
-      "books": [
-        "LeoVegas",
-        "Virgin Bet",
-        "Coral",
-        "Ladbrokes",
         "William Hill"
       ]
     },
@@ -314,8 +304,8 @@
       "fixture": "Valencia v Espanyol",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-19T15:15:00Z",
-      "fairProbability": 0.703,
-      "bookCount": 8,
+      "fairProbability": 0.706,
+      "bookCount": 10,
       "books": [
         "Paddy Power",
         "LeoVegas",
@@ -324,6 +314,21 @@
         "Sky Bet",
         "Betway",
         "Betfair",
+        "William Hill",
+        "Virgin Bet",
+        "LiveScore Bet"
+      ]
+    },
+    {
+      "fixture": "West Bromwich Albion v Sheffield United",
+      "sport": "soccer_efl_champ",
+      "commenceTime": "2026-12-18T20:00:00Z",
+      "fairProbability": 0.705,
+      "bookCount": 4,
+      "books": [
+        "LeoVegas",
+        "Coral",
+        "Ladbrokes",
         "William Hill"
       ]
     }
@@ -958,7 +963,7 @@
       "fixture": "Bayern Munich v Werder Bremen",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-18T19:30:00Z",
-      "fairProbability": 0.824,
+      "fairProbability": 0.811,
       "bookCount": 6,
       "books": [
         "LeoVegas",
@@ -973,7 +978,7 @@
       "fixture": "Frosinone v Lazio",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.786,
+      "fairProbability": 0.791,
       "bookCount": 6,
       "books": [
         "Paddy Power",
@@ -988,11 +993,13 @@
       "fixture": "Augsburg v SC Paderborn",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-19T14:30:00Z",
-      "fairProbability": 0.779,
-      "bookCount": 4,
+      "fairProbability": 0.783,
+      "bookCount": 6,
       "books": [
+        "Paddy Power",
         "LeoVegas",
         "Betway",
+        "Betfair",
         "LiveScore Bet",
         "Virgin Bet"
       ]
@@ -1001,7 +1008,7 @@
       "fixture": "Lecce v Inter Milan",
       "sport": "soccer_italy_serie_a",
       "commenceTime": "2026-12-18T19:45:00Z",
-      "fairProbability": 0.776,
+      "fairProbability": 0.77,
       "bookCount": 6,
       "books": [
         "Paddy Power",
@@ -1017,35 +1024,52 @@
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-19T13:00:00Z",
       "fairProbability": 0.758,
-      "bookCount": 3,
+      "bookCount": 5,
       "books": [
+        "Paddy Power",
         "LeoVegas",
         "Betway",
-        "Virgin Bet"
+        "Virgin Bet",
+        "LiveScore Bet"
       ]
     },
     {
       "fixture": "Bournemouth v Coventry City",
       "sport": "soccer_epl",
       "commenceTime": "2026-12-19T15:00:00Z",
-      "fairProbability": 0.743,
+      "fairProbability": 0.749,
       "bookCount": 4,
       "books": [
         "Betway",
         "LeoVegas",
-        "LiveScore Bet",
-        "Virgin Bet"
+        "Paddy Power",
+        "Betfair"
+      ]
+    },
+    {
+      "fixture": "Brentford v Newcastle United",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T12:30:00Z",
+      "fairProbability": 0.737,
+      "bookCount": 4,
+      "books": [
+        "Betway",
+        "LeoVegas",
+        "Paddy Power",
+        "Betfair"
       ]
     },
     {
       "fixture": "FSV Mainz 05 v 1. FC Köln",
       "sport": "soccer_germany_bundesliga",
       "commenceTime": "2026-12-19T14:30:00Z",
-      "fairProbability": 0.74,
-      "bookCount": 4,
+      "fairProbability": 0.736,
+      "bookCount": 6,
       "books": [
+        "Paddy Power",
         "LeoVegas",
         "Betway",
+        "Betfair",
         "Virgin Bet",
         "LiveScore Bet"
       ]
@@ -1054,28 +1078,7 @@
       "fixture": "FC Energie Cottbus v Holstein Kiel",
       "sport": "soccer_germany_bundesliga2",
       "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.74,
-      "bookCount": 1,
-      "books": [
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "Brentford v Newcastle United",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-19T12:30:00Z",
-      "fairProbability": 0.733,
-      "bookCount": 2,
-      "books": [
-        "Betway",
-        "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "1. FC Nürnberg v VfL Osnabrück",
-      "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-18T17:30:00Z",
-      "fairProbability": 0.728,
+      "fairProbability": 0.736,
       "bookCount": 1,
       "books": [
         "LeoVegas"
@@ -1085,7 +1088,7 @@
       "fixture": "Vancouver Whitecaps FC v New England Revolution",
       "sport": "soccer_usa_mls",
       "commenceTime": "2026-12-19T02:00:00Z",
-      "fairProbability": 0.728,
+      "fairProbability": 0.734,
       "bookCount": 3,
       "books": [
         "LeoVegas",
@@ -1094,13 +1097,24 @@
       ]
     },
     {
-      "fixture": "VfL Wolfsburg v Arminia Bielefeld",
+      "fixture": "1. FC Nürnberg v VfL Osnabrück",
       "sport": "soccer_germany_bundesliga2",
-      "commenceTime": "2026-12-19T12:00:00Z",
+      "commenceTime": "2026-12-18T17:30:00Z",
       "fairProbability": 0.721,
       "bookCount": 1,
       "books": [
         "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "AS Monaco v Nice",
+      "sport": "soccer_france_ligue_one",
+      "commenceTime": "2027-01-02T20:00:00Z",
+      "fairProbability": 0.717,
+      "bookCount": 2,
+      "books": [
+        "Virgin Bet",
+        "LiveScore Bet"
       ]
     },
     {
@@ -1115,12 +1129,26 @@
       ]
     },
     {
-      "fixture": "AS Monaco v Nice",
-      "sport": "soccer_france_ligue_one",
-      "commenceTime": "2027-01-02T20:00:00Z",
-      "fairProbability": 0.714,
-      "bookCount": 2,
+      "fixture": "VfL Wolfsburg v Arminia Bielefeld",
+      "sport": "soccer_germany_bundesliga2",
+      "commenceTime": "2026-12-19T12:00:00Z",
+      "fairProbability": 0.713,
+      "bookCount": 1,
       "books": [
+        "LeoVegas"
+      ]
+    },
+    {
+      "fixture": "CA Osasuna v Villarreal",
+      "sport": "soccer_spain_la_liga",
+      "commenceTime": "2026-12-19T17:30:00Z",
+      "fairProbability": 0.709,
+      "bookCount": 6,
+      "books": [
+        "Paddy Power",
+        "LeoVegas",
+        "Betway",
+        "Betfair",
         "Virgin Bet",
         "LiveScore Bet"
       ]
@@ -1129,23 +1157,12 @@
       "fixture": "Birmingham City v West Ham United",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-19T12:30:00Z",
-      "fairProbability": 0.708,
+      "fairProbability": 0.705,
       "bookCount": 3,
       "books": [
         "LiveScore Bet",
         "Virgin Bet",
         "LeoVegas"
-      ]
-    },
-    {
-      "fixture": "CA Osasuna v Villarreal",
-      "sport": "soccer_spain_la_liga",
-      "commenceTime": "2026-12-19T17:30:00Z",
-      "fairProbability": 0.706,
-      "bookCount": 2,
-      "books": [
-        "LeoVegas",
-        "Betway"
       ]
     },
     {
@@ -1161,10 +1178,25 @@
       ]
     },
     {
+      "fixture": "Leeds United v Fulham",
+      "sport": "soccer_epl",
+      "commenceTime": "2026-12-19T15:00:00Z",
+      "fairProbability": 0.673,
+      "bookCount": 6,
+      "books": [
+        "LeoVegas",
+        "Betway",
+        "Paddy Power",
+        "Betfair",
+        "LiveScore Bet",
+        "Virgin Bet"
+      ]
+    },
+    {
       "fixture": "West Bromwich Albion v Sheffield United",
       "sport": "soccer_efl_champ",
       "commenceTime": "2026-12-18T20:00:00Z",
-      "fairProbability": 0.681,
+      "fairProbability": 0.662,
       "bookCount": 3,
       "books": [
         "LeoVegas",
@@ -1173,27 +1205,16 @@
       ]
     },
     {
-      "fixture": "Leeds United v Fulham",
-      "sport": "soccer_epl",
-      "commenceTime": "2026-12-19T15:00:00Z",
-      "fairProbability": 0.674,
-      "bookCount": 4,
-      "books": [
-        "LeoVegas",
-        "Betway",
-        "LiveScore Bet",
-        "Virgin Bet"
-      ]
-    },
-    {
       "fixture": "Valencia v Espanyol",
       "sport": "soccer_spain_la_liga",
       "commenceTime": "2026-12-19T15:15:00Z",
-      "fairProbability": 0.654,
-      "bookCount": 4,
+      "fairProbability": 0.661,
+      "bookCount": 6,
       "books": [
+        "Paddy Power",
         "LeoVegas",
         "Betway",
+        "Betfair",
         "Virgin Bet",
         "LiveScore Bet"
       ]
