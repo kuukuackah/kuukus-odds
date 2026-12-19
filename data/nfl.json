@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-18T05:08:32.301Z",
-  "gameDate": "20261218",
+  "generatedAt": "2026-12-19T04:58:58.466Z",
+  "gameDate": "20261219",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 14,
-  "quotaRemaining": 986,
+  "quotaUsed": 12,
+  "quotaRemaining": 988,
   "moneyline": [],
-  "moneyline_excluded": []
+  "moneyline_excluded": [
+    {
+      "fixture": "Chicago Bears v Buffalo Bills",
+      "gameDate": "2026-12-19",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Seattle Seahawks v Philadelphia Eagles",
+      "gameDate": "2026-12-19",
+      "reason": "no usable moneyline price"
+    }
+  ]
 }
