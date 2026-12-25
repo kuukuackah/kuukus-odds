@@ -1,14 +1,24 @@
 {
-  "generatedAt": "2026-12-24T05:55:41.059Z",
-  "gameDate": "20261224",
+  "generatedAt": "2026-12-25T05:49:10.557Z",
+  "gameDate": "20261225",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 17,
-  "quotaRemaining": 983,
+  "quotaUsed": 15,
+  "quotaRemaining": 985,
   "moneyline": [],
   "moneyline_excluded": [
     {
-      "fixture": "Houston Texans v Philadelphia Eagles",
-      "gameDate": "2026-12-24",
+      "fixture": "Buffalo Bills v Denver Broncos",
+      "gameDate": "2026-12-25",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Green Bay Packers v Chicago Bears",
+      "gameDate": "2026-12-25",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Los Angeles Rams v Seattle Seahawks",
+      "gameDate": "2026-12-25",
       "reason": "no usable moneyline price"
     }
   ]
