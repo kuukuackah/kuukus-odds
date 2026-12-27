@@ -1,19 +1,64 @@
 {
-  "generatedAt": "2026-12-26T05:42:42.333Z",
-  "gameDate": "20261226",
+  "generatedAt": "2026-12-27T05:32:35.423Z",
+  "gameDate": "20261227",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 22,
-  "quotaRemaining": 978,
+  "quotaUsed": 23,
+  "quotaRemaining": 977,
   "moneyline": [],
   "moneyline_excluded": [
     {
+      "fixture": "Arizona Cardinals v New Orleans Saints",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Carolina Panthers v Pittsburgh Steelers",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
       "fixture": "Cincinnati Bengals v Indianapolis Colts",
-      "gameDate": "2026-12-26",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Cleveland Browns v Baltimore Ravens",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Jacksonville Jaguars v Dallas Cowboys",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Los Angeles Chargers v Miami Dolphins",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "New England Patriots v New York Jets",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "San Francisco 49ers v Kansas City Chiefs",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Tampa Bay Buccaneers v Atlanta Falcons",
+      "gameDate": "2026-12-27",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Tennessee Titans v Las Vegas Raiders",
+      "gameDate": "2026-12-27",
       "reason": "no usable moneyline price"
     },
     {
       "fixture": "Washington Commanders v Minnesota Vikings",
-      "gameDate": "2026-12-26",
+      "gameDate": "2026-12-27",
       "reason": "no usable moneyline price"
     }
   ]
