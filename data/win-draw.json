@@ -1,263 +1,299 @@
 {
-  "generatedAt": "2026-12-28T06:06:55.264Z",
+  "generatedAt": "2026-12-29T06:57:42.499Z",
   "source": "Football Prediction API (boggio-analytics, via RapidAPI) — single-source model odds, not a multi-bookmaker median",
-  "quotaUsed": 23,
-  "quotaRemaining": 77,
+  "quotaUsed": 24,
+  "quotaRemaining": 76,
   "winOrDraw": [
     {
-      "fixture": "Al Ahly Cairo v Al Ittihad Alexandria",
+      "fixture": "Mes Shahr-e Babak v Tractor Tabriz",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T12:45:00",
+      "favoriteTeam": "Tractor Tabriz",
+      "fairProbability": 0.942,
+      "quotedDoubleChanceOdds": 1.007
+    },
+    {
+      "fixture": "Al-Ain FC v Ajman Club",
+      "competition": "UAE — Pro-League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T15:45:00",
+      "favoriteTeam": "Al-Ain FC",
+      "fairProbability": 0.875,
+      "quotedDoubleChanceOdds": 1.05
+    },
+    {
+      "fixture": "Hapoel Petah Tikva v Maccabi Haifa",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T17:45:00",
+      "favoriteTeam": "Maccabi Haifa",
+      "fairProbability": 0.865,
+      "quotedDoubleChanceOdds": 1.064
+    },
+    {
+      "fixture": "Beitar Jerusalem v Bnei Sakhnin",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Beitar Jerusalem",
+      "fairProbability": 0.842,
+      "quotedDoubleChanceOdds": 1.08
+    },
+    {
+      "fixture": "Wadi Degla v Asyut Petroleum",
       "competition": "Egypt — Premier League",
       "federation": "CAF",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "Al Ahly Cairo",
-      "fairProbability": 0.887,
-      "quotedDoubleChanceOdds": 1.045
+      "commenceTime": "2026-12-29T15:00:00",
+      "favoriteTeam": "Wadi Degla",
+      "fairProbability": 0.838,
+      "quotedDoubleChanceOdds": 1.102
     },
     {
-      "fixture": "Fylde v Gateshead",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Fylde",
-      "fairProbability": 0.869,
-      "quotedDoubleChanceOdds": 1.062
-    },
-    {
-      "fixture": "Carlisle v Hartlepool",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Carlisle",
-      "fairProbability": 0.856,
-      "quotedDoubleChanceOdds": 1.074
-    },
-    {
-      "fixture": "Maritimo v SC Braga",
-      "competition": "Portugal — Primeira Liga",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "SC Braga",
-      "fairProbability": 0.809,
-      "quotedDoubleChanceOdds": 1.16
-    },
-    {
-      "fixture": "Borneo Samarinda v Madura United",
-      "competition": "Indonesia — Super League",
+      "fixture": "Kheybar Khorramabad v Esteghlal Tehran",
+      "competition": "Iran — Pro League",
       "federation": "AFC",
-      "commenceTime": "2026-12-28T12:00:00",
-      "favoriteTeam": "Borneo Samarinda",
-      "fairProbability": 0.806,
-      "quotedDoubleChanceOdds": 1.135
+      "commenceTime": "2026-12-29T12:00:00",
+      "favoriteTeam": "Esteghlal Tehran",
+      "fairProbability": 0.794,
+      "quotedDoubleChanceOdds": 1.143
     },
     {
-      "fixture": "Halifax v Scunthorpe",
-      "competition": "England — National League",
+      "fixture": "Wrexham v Blackburn",
+      "competition": "England — Championship",
       "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Halifax",
-      "fairProbability": 0.793,
-      "quotedDoubleChanceOdds": 1.138
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Wrexham",
+      "fairProbability": 0.791,
+      "quotedDoubleChanceOdds": 1.162
     },
     {
-      "fixture": "Sydney FC v Macarthur FC",
+      "fixture": "ZED FC v Smouha SC",
+      "competition": "Egypt — Premier League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "ZED FC",
+      "fairProbability": 0.75,
+      "quotedDoubleChanceOdds": 1.218
+    },
+    {
+      "fixture": "Tala'ea El-Gaish v Ceramica Cleopatra",
+      "competition": "Egypt — Premier League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-29T15:00:00",
+      "favoriteTeam": "Ceramica Cleopatra",
+      "fairProbability": 0.742,
+      "quotedDoubleChanceOdds": 1.238
+    },
+    {
+      "fixture": "Modern Sport FC v Al Masry Port Said",
+      "competition": "Egypt — Premier League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Al Masry Port Said",
+      "fairProbability": 0.725,
+      "quotedDoubleChanceOdds": 1.264
+    },
+    {
+      "fixture": "Al Sharjah SC v Al-Nasr Dubai",
+      "competition": "UAE — Pro-League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T12:55:00",
+      "favoriteTeam": "Al Sharjah SC",
+      "fairProbability": 0.717,
+      "quotedDoubleChanceOdds": 1.242
+    },
+    {
+      "fixture": "Penafiel v Amarante",
+      "competition": "Portugal — Liga Portugal 2",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Penafiel",
+      "fairProbability": 0.708,
+      "quotedDoubleChanceOdds": 1.296
+    },
+    {
+      "fixture": "Ironi Kiryat Shmona v Hapoel Jerusalem",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T17:30:00",
+      "favoriteTeam": "Ironi Kiryat Shmona",
+      "fairProbability": 0.696,
+      "quotedDoubleChanceOdds": 1.295
+    },
+    {
+      "fixture": "Melbourne Victory v Wellington Phoenix",
       "competition": "Australia — A-League",
       "federation": "AFC",
-      "commenceTime": "2026-12-28T08:00:00",
-      "favoriteTeam": "Sydney FC",
-      "fairProbability": 0.757,
-      "quotedDoubleChanceOdds": 1.232
-    },
-    {
-      "fixture": "Sutton United v Southend",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Southend",
-      "fairProbability": 0.754,
-      "quotedDoubleChanceOdds": 1.194
-    },
-    {
-      "fixture": "El Gouna v Ghazl El Mahalla",
-      "competition": "Egypt — Premier League",
-      "federation": "CAF",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Ghazl El Mahalla",
-      "fairProbability": 0.69,
-      "quotedDoubleChanceOdds": 1.322
-    },
-    {
-      "fixture": "Arema Malang v Persita Tangerang",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-28T08:30:00",
-      "favoriteTeam": "Persita Tangerang",
-      "fairProbability": 0.67,
-      "quotedDoubleChanceOdds": 1.368
-    },
-    {
-      "fixture": "Woking v Yeovil",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Woking",
-      "fairProbability": 0.666,
-      "quotedDoubleChanceOdds": 1.386
-    },
-    {
-      "fixture": "El Qanah v Petrojet Suez",
-      "competition": "Egypt — Premier League",
-      "federation": "CAF",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "El Qanah",
-      "fairProbability": 0.666,
+      "commenceTime": "2026-12-29T08:45:00",
+      "favoriteTeam": "Melbourne Victory",
+      "fairProbability": 0.681,
       "quotedDoubleChanceOdds": 1.374
     },
     {
-      "fixture": "Tamworth v Kidderminster",
-      "competition": "England — National League",
+      "fixture": "Ironi Tiberias v Maccabi Petah Tikva",
+      "competition": "Israel — Premier League",
       "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Tamworth",
-      "fairProbability": 0.663,
-      "quotedDoubleChanceOdds": 1.388
+      "commenceTime": "2026-12-29T17:30:00",
+      "favoriteTeam": "Maccabi Petah Tikva",
+      "fairProbability": 0.671,
+      "quotedDoubleChanceOdds": 1.352
     },
     {
-      "fixture": "Altrincham v Barrow",
-      "competition": "England — National League",
+      "fixture": "Casa Pia v Famalicao",
+      "competition": "Portugal — Primeira Liga",
       "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Barrow",
-      "fairProbability": 0.636,
-      "quotedDoubleChanceOdds": 1.413
+      "commenceTime": "2026-12-29T18:45:00",
+      "favoriteTeam": "Famalicao",
+      "fairProbability": 0.67,
+      "quotedDoubleChanceOdds": 1.386
     }
   ],
   "winOrDraw_excluded": [],
   "straightWin": [
     {
-      "fixture": "Fylde v Gateshead",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Fylde",
-      "fairProbability": 0.694,
-      "quotedOdds": 1.312
+      "fixture": "Mes Shahr-e Babak v Tractor Tabriz",
+      "competition": "Iran — Pro League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T12:45:00",
+      "favoriteTeam": "Tractor Tabriz",
+      "fairProbability": 0.774,
+      "quotedOdds": 1.173
     },
     {
-      "fixture": "Al Ahly Cairo v Al Ittihad Alexandria",
+      "fixture": "Al-Ain FC v Ajman Club",
+      "competition": "UAE — Pro-League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T15:45:00",
+      "favoriteTeam": "Al-Ain FC",
+      "fairProbability": 0.695,
+      "quotedOdds": 1.295
+    },
+    {
+      "fixture": "Hapoel Petah Tikva v Maccabi Haifa",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T17:45:00",
+      "favoriteTeam": "Maccabi Haifa",
+      "fairProbability": 0.671,
+      "quotedOdds": 1.354
+    },
+    {
+      "fixture": "Beitar Jerusalem v Bnei Sakhnin",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Beitar Jerusalem",
+      "fairProbability": 0.62,
+      "quotedOdds": 1.472
+    },
+    {
+      "fixture": "Wadi Degla v Asyut Petroleum",
       "competition": "Egypt — Premier League",
       "federation": "CAF",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "Al Ahly Cairo",
-      "fairProbability": 0.673,
-      "quotedOdds": 1.355
+      "commenceTime": "2026-12-29T15:00:00",
+      "favoriteTeam": "Wadi Degla",
+      "fairProbability": 0.566,
+      "quotedOdds": 1.608
     },
     {
-      "fixture": "Carlisle v Hartlepool",
-      "competition": "England — National League",
+      "fixture": "Wrexham v Blackburn",
+      "competition": "England — Championship",
       "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Carlisle",
-      "fairProbability": 0.658,
-      "quotedOdds": 1.378
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Wrexham",
+      "fairProbability": 0.526,
+      "quotedOdds": 1.792
     },
     {
-      "fixture": "Halifax v Scunthorpe",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Halifax",
-      "fairProbability": 0.571,
-      "quotedOdds": 1.588
-    },
-    {
-      "fixture": "Borneo Samarinda v Madura United",
-      "competition": "Indonesia — Super League",
+      "fixture": "Kheybar Khorramabad v Esteghlal Tehran",
+      "competition": "Iran — Pro League",
       "federation": "AFC",
-      "commenceTime": "2026-12-28T12:00:00",
-      "favoriteTeam": "Borneo Samarinda",
-      "fairProbability": 0.565,
-      "quotedOdds": 1.582
+      "commenceTime": "2026-12-29T12:00:00",
+      "favoriteTeam": "Esteghlal Tehran",
+      "fairProbability": 0.497,
+      "quotedOdds": 1.82
     },
     {
-      "fixture": "Maritimo v SC Braga",
-      "competition": "Portugal — Primeira Liga",
+      "fixture": "Al Sharjah SC v Al-Nasr Dubai",
+      "competition": "UAE — Pro-League",
+      "federation": "AFC",
+      "commenceTime": "2026-12-29T12:55:00",
+      "favoriteTeam": "Al Sharjah SC",
+      "fairProbability": 0.452,
+      "quotedOdds": 1.98
+    },
+    {
+      "fixture": "Tala'ea El-Gaish v Ceramica Cleopatra",
+      "competition": "Egypt — Premier League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-29T15:00:00",
+      "favoriteTeam": "Ceramica Cleopatra",
+      "fairProbability": 0.427,
+      "quotedOdds": 2.138
+    },
+    {
+      "fixture": "Penafiel v Amarante",
+      "competition": "Portugal — Liga Portugal 2",
       "federation": "UEFA",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "SC Braga",
-      "fairProbability": 0.559,
-      "quotedOdds": 1.698
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Penafiel",
+      "fairProbability": 0.425,
+      "quotedOdds": 2.12
     },
     {
-      "fixture": "Sydney FC v Macarthur FC",
+      "fixture": "Ironi Kiryat Shmona v Hapoel Jerusalem",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T17:30:00",
+      "favoriteTeam": "Ironi Kiryat Shmona",
+      "fairProbability": 0.422,
+      "quotedOdds": 2.145
+    },
+    {
+      "fixture": "Melbourne Victory v Wellington Phoenix",
       "competition": "Australia — A-League",
       "federation": "AFC",
-      "commenceTime": "2026-12-28T08:00:00",
-      "favoriteTeam": "Sydney FC",
-      "fairProbability": 0.505,
-      "quotedOdds": 1.862
-    },
-    {
-      "fixture": "Sutton United v Southend",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Southend",
-      "fairProbability": 0.501,
-      "quotedOdds": 1.81
-    },
-    {
-      "fixture": "Woking v Yeovil",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Woking",
+      "commenceTime": "2026-12-29T08:45:00",
+      "favoriteTeam": "Melbourne Victory",
       "fairProbability": 0.411,
-      "quotedOdds": 2.204
+      "quotedOdds": 2.288
     },
     {
-      "fixture": "Arema Malang v Persita Tangerang",
-      "competition": "Indonesia — Super League",
-      "federation": "AFC",
-      "commenceTime": "2026-12-28T08:30:00",
-      "favoriteTeam": "Persita Tangerang",
+      "fixture": "Modern Sport FC v Al Masry Port Said",
+      "competition": "Egypt — Premier League",
+      "federation": "CAF",
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "Al Masry Port Said",
       "fairProbability": 0.408,
-      "quotedOdds": 2.196
+      "quotedOdds": 2.234
     },
     {
-      "fixture": "Tamworth v Kidderminster",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Tamworth",
-      "fairProbability": 0.391,
-      "quotedOdds": 2.314
-    },
-    {
-      "fixture": "Altrincham v Barrow",
-      "competition": "England — National League",
-      "federation": "UEFA",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Barrow",
-      "fairProbability": 0.374,
-      "quotedOdds": 2.412
-    },
-    {
-      "fixture": "El Qanah v Petrojet Suez",
+      "fixture": "ZED FC v Smouha SC",
       "competition": "Egypt — Premier League",
       "federation": "CAF",
-      "commenceTime": "2026-12-28T18:00:00",
-      "favoriteTeam": "El Qanah",
-      "fairProbability": 0.36,
-      "quotedOdds": 2.532
+      "commenceTime": "2026-12-29T18:00:00",
+      "favoriteTeam": "ZED FC",
+      "fairProbability": 0.404,
+      "quotedOdds": 2.264
     },
     {
-      "fixture": "El Gouna v Ghazl El Mahalla",
-      "competition": "Egypt — Premier League",
-      "federation": "CAF",
-      "commenceTime": "2026-12-28T15:00:00",
-      "favoriteTeam": "Ghazl El Mahalla",
-      "fairProbability": 0.348,
-      "quotedOdds": 2.614
+      "fixture": "Ironi Tiberias v Maccabi Petah Tikva",
+      "competition": "Israel — Premier League",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T17:30:00",
+      "favoriteTeam": "Maccabi Petah Tikva",
+      "fairProbability": 0.402,
+      "quotedOdds": 2.265
+    },
+    {
+      "fixture": "Casa Pia v Famalicao",
+      "competition": "Portugal — Primeira Liga",
+      "federation": "UEFA",
+      "commenceTime": "2026-12-29T18:45:00",
+      "favoriteTeam": "Famalicao",
+      "fairProbability": 0.379,
+      "quotedOdds": 2.496
     }
   ],
   "straightWin_excluded": []
