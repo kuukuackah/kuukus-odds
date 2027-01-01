@@ -1,15 +1,9 @@
 {
-  "generatedAt": "2026-12-31T06:04:50.712Z",
-  "gameDate": "20261231",
+  "generatedAt": "2027-01-01T06:39:23.814Z",
+  "gameDate": "20270101",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 26,
-  "quotaRemaining": 974,
+  "quotaUsed": 23,
+  "quotaRemaining": 977,
   "moneyline": [],
-  "moneyline_excluded": [
-    {
-      "fixture": "Baltimore Ravens v Cincinnati Bengals",
-      "gameDate": "2026-12-31",
-      "reason": "no usable moneyline price"
-    }
-  ]
+  "moneyline_excluded": []
 }
