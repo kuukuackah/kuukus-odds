@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2027-01-01T06:39:23.814Z",
-  "gameDate": "20270101",
+  "generatedAt": "2027-01-02T05:56:14.227Z",
+  "gameDate": "20270102",
   "source": "Tank01 NFL Betting Odds (RapidAPI) — median across real sportsbooks (bet365, DraftKings, FanDuel, BetMGM, Caesars, ESPN BET, BetRivers, BallyBet, and others)",
-  "quotaUsed": 23,
-  "quotaRemaining": 977,
+  "quotaUsed": 27,
+  "quotaRemaining": 973,
   "moneyline": [],
-  "moneyline_excluded": []
+  "moneyline_excluded": [
+    {
+      "fixture": "Kansas City Chiefs v Los Angeles Chargers",
+      "gameDate": "2027-01-02",
+      "reason": "no usable moneyline price"
+    },
+    {
+      "fixture": "Washington Commanders v Jacksonville Jaguars",
+      "gameDate": "2027-01-02",
+      "reason": "no usable moneyline price"
+    }
+  ]
 }
